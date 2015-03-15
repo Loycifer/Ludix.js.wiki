@@ -1,6 +1,10 @@
-- [[Home|Home]]
-
-
-* L
-  - .objects
-    - .Sprite
+* [[Home|Home]]
+* Tutorial
+* API
+  * L
+    * .audio
+    * .mouse
+    * .objects
+      * .Layer()
+      * .Scene()
+      * .Sprite()
