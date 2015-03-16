@@ -1,8 +1,5 @@
 * [[Home|Home]]
 * Tutorial
-  * Getting Started
-  * Creating a Sprite
-  * Mouse and keyboard
 
 API
 * **L** *namespace*
