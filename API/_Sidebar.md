@@ -1,10 +1,9 @@
-* [[Home|Home]]
-* Tutorial
-  * Getting Started
-  * Creating a Sprite
-  * Mouse and keyboard
+**[[Home|Home]]**
 
-API
+**[[Tutorial|Tutorial]]]**
+
+**[[API Reference|API]]**
+
 * **L** *namespace*
   * **.audio** *namespace*
   * **.display** *namespace*
@@ -15,8 +14,10 @@ API
   * .objects *namespace*
     * .Camera() *class*
     * .Layer() *class*
+    * .Music() *class*
     * .Scene() *class*
     * .Skeleton() *class*
+    * .SoundEffect() *class*
     * .Sprite() *class*
     * .Textbox() *class*
     * .Timeline() *class*
