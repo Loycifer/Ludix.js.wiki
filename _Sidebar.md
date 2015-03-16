@@ -4,10 +4,10 @@
   * Creating a Sprite
   * Mouse and keyboard
 * API
-  * L *namespace*
-    * .audio *namespace*
-    * .display *namespace*
-    * .keyboard *namespace*
+  * **L** *namespace*
+    * **.audio** *namespace*
+    * **.display** *namespace*
+    * **.keyboard** *namespace*
       * .Keymap() *class*
     * .load *namespace*
     * .mouse *namespace*
