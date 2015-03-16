@@ -1,8 +1,8 @@
-[[Home|Home]]
+**[[Home|Home]]**
 
-Tutorial
+**Tutorial**
 * Getting Started
 * Creating a Sprite
 * Mouse and keyboard
 
-[[API]]
+**[[API|API]]**
