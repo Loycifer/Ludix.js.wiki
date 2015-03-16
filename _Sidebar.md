@@ -2,4 +2,4 @@
 
 **[[Tutorial]]**
 
-**[[API Reference|API]]**
+**[[API]]**
