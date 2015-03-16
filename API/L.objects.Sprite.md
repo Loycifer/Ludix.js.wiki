@@ -34,7 +34,7 @@ Methods
 - .getVertices()
 - .getX()
 - .getY()
-_ .handleClick(...)
+- .handleClick(...)
 - .isClickedPrecise(...)
 - .multiplyScale(...)
 - .pushPosition(...)
