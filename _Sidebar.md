@@ -1,5 +1,5 @@
 **[[Home]]**
 
-**[[Tutorial|Tutorial]]**
+**[[Tutorial]]**
 
 **[[API Reference|API]]**
