@@ -1,6 +1,8 @@
 Class
 
+```javascript
 L.objects.Sprite
+```
 
 Properties
   - .x
