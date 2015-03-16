@@ -5,4 +5,4 @@
 * Creating a Sprite
 * Mouse and keyboard
 
-**[[API|API]]**
+**[[API Reference|API]]**
