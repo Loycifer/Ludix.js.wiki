@@ -1,11 +1,9 @@
 Class
 
-```javascript
-L.objects.Sprite
-```
+- L.objects.Sprite
 
 Properties
-  - .x
+- .x
 
 Methods
-  - .update
+- .update
