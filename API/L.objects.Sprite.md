@@ -1,26 +1,24 @@
-Class
-
+Contents
 - L.objects.Sprite
-
-Properties
-- .alpha
-- .angle
-- .center.x
-- .center.y
-- .handle.x
-- .handle.y
-- .height
-- .isClickable
-- .onClick
-- .offset.x
-- .offset.y
-- .scale.x
-- .scale.y
-- .visible
-- .width
-- .x
-- .y
-- .z
+    - .alpha
+    - .angle
+    - .center.x
+    - .center.y
+    - .handle.x
+    - .handle.y
+    - .height
+    - .isClickable
+    - .onClick
+    - .offset.x
+    - .offset.y
+    - .scale.x
+    - .scale.y
+    - .texture
+    - .visible
+    - .width
+    - .x
+    - .y
+    - .z
 
 Methods
 - .autoDraw(...)
