@@ -17,7 +17,7 @@
     - .newLayer(...)
     - .setScene()
 
-===
+---
 
 ####L.objects.Scene(...)
 Creates a new Scene instance
