@@ -43,7 +43,8 @@ var titleScene = new L.objects.Scene('title');
 ###Properties
 
 ####.bgFill
-**String|Object** Holds the color or fill style of the scene's background.  Default value is `'blueviolet'`.
+#####string | gradient | pattern
+Holds the color or fill style of the scene's background.  Default value is `'blueviolet'`.
 
 #####Example
 ```javascript
