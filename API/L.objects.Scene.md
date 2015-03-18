@@ -1,4 +1,4 @@
-- L.objects.Scene(...)
+- [L.objects.Scene(...)](#lobjectsscene)
   - Properties
     - .activeLayer
     - .bgFill
@@ -16,6 +16,8 @@
     - .handleClick(...)
     - .newLayer(...)
     - .setScene()
+
+===
 
 ####L.objects.Scene(...)
 Creates a new Scene instance
