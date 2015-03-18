@@ -19,12 +19,15 @@
 
 ####L.objects.Scene(...)
 Creates a new Scene instance
+
 #####Syntax
-```javascri[t
+```javascript
 new L.objects.Scene(string: sceneName);
 ```
+
 #####Parameters
 - **sceneName** - *Required.* The name of the scene object.
+
 #####Example
 ```javascript
 
