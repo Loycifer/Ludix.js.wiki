@@ -24,13 +24,20 @@ Creates a new Scene instance
 
 #####Syntax
 ```javascript
-new L.objects.Scene(string: sceneName);
+new L.objects.Scene(string: name);
 ```
 
 #####Parameters
-- **sceneName** - *Required.* The name of the scene object.
+- **name** - *Required.* The name of the scene object.
 
 #####Example
 ```javascript
+var titleScene = new L.objects.Scene('title');
 
 ```
+
+[Back to top](#top)
+
+###Properties
+
+####.bgFill
