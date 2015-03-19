@@ -13,6 +13,7 @@
     - .addObjectToLayer(...)
     - .autoDraw(...)
     - .autoUpdate(...)
+    - .draw(...)
     - .handleClick(...)
     - .newLayer(...)
     - .setScene()
@@ -195,6 +196,68 @@ scene.addObjectToLayer(object: gameOject, string: layerName);
 
 ```javascript
 scene.addObjectToLayer(someObject, 'background');
+
+```
+
+[Back to top](#top)
+
+---
+
+####.autoDraw(...) :no_entry_sign:
+This method is called by the engine when no .draw(...) method has been specified.  Overwriting this method is not recommended.
+
+#####Syntax
+```javascript
+scene.autoDraw();
+```
+
+#####Example
+
+```javascript
+scene.autoDraw(L.system.bufferContext[0]);
+
+```
+
+[Back to top](#top)
+
+---
+
+####.autoUpdate(...) :no_entry_sign:
+This method is called by the engine when no .update(...) method has been specified.  Overwriting this method is not recommended.
+
+#####Syntax
+```javascript
+scene.autoUpdate(float: dt);
+```
+
+#####Parameters
+- **dt** - *Required.* This argument holds the current frame's delta time value.
+
+#####Example
+
+```javascript
+scene.autoUpdate(L.system.dt);
+
+```
+
+[Back to top](#top)
+
+---
+
+####.draw()
+This method is called by the engine.  By default, the .draw() method points to the autoDraw(...) method.  Overwriting this method should not be necessary.
+
+#####Syntax
+```javascript
+scene.draw(CanvasRenderingContext2D: ctx);
+```
+
+#####Example
+
+```javascript
+scene.draw = function() {
+//custom draw code
+};
 
 ```
 
