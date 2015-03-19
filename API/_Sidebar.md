@@ -11,7 +11,7 @@
   * **.keyboard** *namespace*
     * **.Keymap()** *class*
   * **[.load](L.load)** *namespace*
-  * **.mouse** *namespace*
+  * **[.mouse](L.mouse)** *namespace*
   * **.objects** *namespace*
     * **.Camera()** *class*
     * **.Layer()** *class*
