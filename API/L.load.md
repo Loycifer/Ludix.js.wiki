@@ -3,7 +3,7 @@
   - [.base64Texture(...)](#base64texture)
   - [.texture(...)](#texture)
 
-####L.load
+###L.load
 This namespace holds the functions used for loading image and audio resources.  Resources should be loaded during your game's .settings() function if they are needed at the start of the game.  For large games, you may choose to delay loading certain resources until needed, such as before specific levels or scenes.
 
 [Back to top](#top)

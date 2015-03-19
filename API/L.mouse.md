@@ -10,7 +10,7 @@
     - [.setMouseCoords(...)](#setmousecoords)
     - [.setupEventListeners()](#setupeventlisteners)
 
-####L.mouse
+###L.mouse
 This namespace holds properties and functions related to mouse and touch input.
 
 ###Properties

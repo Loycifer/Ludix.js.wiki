@@ -21,7 +21,7 @@
 
 ---
 
-####L.objects.Scene(...)
+###L.objects.Scene(...)
 Creates a new Scene instance.  The Scene is the most basic building block of the engine.  Each scene can contain multiple layers, while each layer can contain multiple game objects.
 
 #####Syntax
