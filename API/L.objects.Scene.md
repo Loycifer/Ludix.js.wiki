@@ -10,7 +10,7 @@
     - [.name](#name)
   - [Instance Methods](#instance-methods)
     - [.addLayerObject(...)](#addlayerobject)
-    - [.addObjectToLayer(...)](#addobjectttolayer)
+    - [.addObjectToLayer(...)](#addobjecttolayer)
     - [.autoDraw()](#autodraw)
     - [.autoUpdate(...)](#autoupdate)
     - [.draw()](#draw)
@@ -204,7 +204,7 @@ scene.addObjectToLayer(someObject, 'background');
 
 ---
 
-####.autoDraw(...) :no_entry_sign:
+####.autoDraw(...)
 This method is called by the engine when no .draw(...) method has been specified.  Overwriting this method is not recommended.
 
 #####Syntax
@@ -223,7 +223,7 @@ scene.autoDraw(L.system.bufferContext[0]);
 
 ---
 
-####.autoUpdate(...) :no_entry_sign:
+####.autoUpdate(...)
 This method is called by the engine when no .update(...) method has been specified.  Overwriting this method is not recommended.
 
 #####Syntax

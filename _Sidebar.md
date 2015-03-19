@@ -1,5 +1,5 @@
-**[[Home]]**
+**[Home](Home)**
 
 **[Tutorial](Tutorial)**
 
-**[[API]]**
+**[API](API)**
