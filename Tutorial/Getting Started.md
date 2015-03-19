@@ -15,7 +15,7 @@ and replace it with this:
 <script src="ZombieBaseball.js"></script>
 ```
 
-If you decide to use more than one .js file for your game, be sure to load them into the .html file by adding the appropriate <script> tags.  You may also wish to change the <title> tag of the .html file.
+If you decide to use more than one .js file for your game, be sure to load them into the .html file by adding the appropriate &lt;script&gt; tags.  You may also wish to change the &lt;title&gt; tag of the .html file.
 
 The 'Ludix' folder holds the engine source code.  There are two versions, 'Ludix.js', and 'Ludix.min.js'.  The first is the original source with logical variable names and comments, and the second is a much smaller minified version.  For easier debugging, you can instruct your .html file to load 'Ludix.js' instead of 'Ludix.min.js'.  When you're ready to publish your game, you should revert to 'Ludix.min.js' and optionally delete 'Ludix.js'.
 
