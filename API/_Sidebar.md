@@ -10,7 +10,7 @@
   * **.display** *namespace*
   * **.keyboard** *namespace*
     * **.Keymap()** *class*
-  * **.load** *namespace*
+  * **[.load](L.load)** *namespace*
   * **.mouse** *namespace*
   * **.objects** *namespace*
     * **.Camera()** *class*
