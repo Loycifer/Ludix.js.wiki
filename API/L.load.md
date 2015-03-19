@@ -1,26 +1,26 @@
-- L.load
-  - .audio(...)
-  - .base64Texture(...)
-  - .texture(...)
+- [L.load](#lload)
+  - [.audio(...)](#audio)
+  - [.base64Texture(...)](#base64texture)
+  - [.texture(...)](#texture)
 
 ####L.load
-This namespace holds the functions used for leading image and audio resources.  Resources should be loaded during your game's .settings() function if they are needed at the start of the game.  For large games, you may choose to delay loading certain resources until needed, such as before specific levels or scenes.
+This namespace holds the functions used for loading image and audio resources.  Resources should be loaded during your game's .settings() function if they are needed at the start of the game.  For large games, you may choose to delay loading certain resources until needed, such as before specific levels or scenes.
 
 [Back to top](#top)
 
 ---
 
 ####.audio(...)
-This function loads audio files into the engines resource pool.  This function only checks the specified 'resources/sounds' folder.  Currently, the engine looks for audio files of highest compatibility with the browser, choosing from *.ogg, *.m4a, and *.wav.  It is recommended that you have each audio file both in *.ogg and *.m4a format.  *.mp3 files are not supported for licensing reasons.  After loading, the texture can be accessed at L.sound['soundName'].
+This function loads audio files into the engines resource pool.  These files can then be used for sound effects and music.  This function only checks the specified 'resources/sounds' folder.  Currently, the engine looks for audio files of highest compatibility with the browser, choosing from *.ogg, *.m4a, and *.wav.  It is recommended that you have each audio file both in *.ogg and *.m4a format.  *.mp3 files are not supported for licensing reasons.  After loading, the texture can be accessed at L.sound['soundName'].
 
 #####Syntax
 ```javascript
-L.load.audio(string: fileName[, string: audioName);
+L.load.audio(string: fileName[, string: soundName);
 ```
 
 #####Parameters
 - **fileName** - *Required.* The name of the audio file to load. The filename should *not* have a file extension, as the engine will automatically concatenate the most compatible extension to the file name.  Fallback file selection is a planned feature.  This can contain path information if the image is in a subfolder.
-- **audioName** - *Optional.*  A name by which to refer to the audio buffer from within the engine. This name should be unique; if two audio files are loaded with the same audioName, the second will overwrite the first.  If no name is supplied, the name becomes the filename.  It is recommended that you enter your own audioName.
+- **soundName** - *Optional.*  A name by which to refer to the audio buffer from within the engine. This name should be unique; if two audio files are loaded with the same soundName, the second will overwrite the first.  If no name is supplied, the name becomes the filename.  It is recommended that you enter your own soundName.
 
 #####Example
 
