@@ -1,22 +1,23 @@
 - [L.objects.Scene(...)](#lobjectsscene)
-  - Instance Properties
-    - .activeLayer
-    - .bgFill
-    - .camera
-    - .keymap
-    - .layerOrder
-    - .layers
-    - .motionBlur
-    - .name
-  - Instance Methods
-    - .addLayerObject(...)
-    - .addObjectToLayer(...)
-    - .autoDraw(...)
-    - .autoUpdate(...)
-    - .draw(...)
-    - .handleClick(...)
-    - .newLayer(...)
-    - .setScene()
+  - [Instance Properties](#instance-properties)
+    - [.activeLayer](#activelayer)
+    - [.bgFill](#bgfill)
+    - [.camera](#camera)
+    - [.keymap](#keymap)
+    - [.layerOrder](#layerorder)
+    - [.layers](#layers)
+    - [.motionBlur](#motionblur)
+    - [.name](#name)
+  - [Instance Methods](#instance-methods)
+    - [.addLayerObject(...)](#addlayerobject)
+    - [.addObjectToLayer(...)](#addobjectttolayer)
+    - [.autoDraw()](#autodraw)
+    - [.autoUpdate(...)](#autoupdate)
+    - [.draw()](#draw)
+    - [.handleClick(...)](#handleclick)
+    - [.newLayer(...)](#newlayer)
+    - [.setScene()](#setscene)
+    - [.update(...)](#update)
 
 ---
 
@@ -249,7 +250,7 @@ This method is called by the engine.  By default, the .draw() method points to t
 
 #####Syntax
 ```javascript
-scene.draw(CanvasRenderingContext2D: ctx);
+scene.draw();
 ```
 
 #####Example
@@ -257,6 +258,100 @@ scene.draw(CanvasRenderingContext2D: ctx);
 ```javascript
 scene.draw = function() {
 //custom draw code
+};
+
+```
+
+[Back to top](#top)
+
+---
+
+
+####.handleClick(...)
+This method is called by the engine when a mouse or touch event fires.
+
+#####Syntax
+```javascript
+scene.handleClick(float: mouseX, float: mouseY, event: e);
+```
+
+#####Parameters
+- **mouseX** - *Required.* The screen X position of the mouse event.
+- **mouseY** - *Required.* The screen Y position of the mouse event.
+- **e** - *Required.* The mouse event.
+
+
+#####Example
+
+```javascript
+scene.handleClick(100,50,e);
+```
+
+[Back to top](#top)
+
+---
+
+####.newLayer(...)
+Creates a new layer and adds it to the scene.
+
+#####Syntax
+```javascript
+scene.newLayer(string: name);
+```
+
+#####Parameters
+- **name** - *Required.* The name of the layer.
+
+
+#####Example
+
+```javascript
+var skyLayer = scene.newLayer('sky');
+```
+
+[Back to top](#top)
+
+---
+
+####.setScene()
+Instructs the engine to switch to this scene before the next frame.  This is the most visually stable way of switching scenes.  Use this instead of setting L.system.currentScene directly.
+
+#####Syntax
+```javascript
+scene.setScene();
+```
+
+#####Example
+
+```javascript
+if (condition === met)
+{
+    scene.setScene();
+}
+```
+
+[Back to top](#top)
+
+---
+
+####.update(...)
+This method is called by the engine.  By default, this method points to the .autoUpdate(...) method.
+
+#####Syntax
+```javascript
+scene.update(float: dt);
+```
+
+#####Parameters
+- **dt** - *Required.* This argument holds the current frame's delta time value.
+
+#####Example
+
+```javascript
+scene.update = function(dt)
+{
+    this.timePassed += dt;
+    this.autoUpdate(dt);
 };
 
 ```
