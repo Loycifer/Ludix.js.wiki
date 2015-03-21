@@ -3,7 +3,7 @@
 
 If you haven't already, clone or [download](https://github.com/Loycifer/Ludix.js/archive/master.zip) the Ludix.js repository.  In the repository, you'll find a folder called 'build'.  This is the folder you'll want to use to build your game or application.  You can work directly in this folder, move it, copy it, and/or rename it.  You probably should rename it.  Unless your game is called 'build'.
 
-In this folder, you'll see two important files, 'index.html' and 'YOURGAME.js'.  The first is the .html page on which your game runs, and the second is the .js file where you'll be writing your game script.  Go ahead and rename 'YOURGAME.js', and be sure to update 'index.html' accordingly.  For example, if you called your JavaScript file ZombieBaseball.js, find this line in your .html file:
+In this folder, you'll see two important files, 'index.html' and 'YOURGAME.js'.  The first is the .html page on which your game runs, and the second is the JavaScript file where you'll be writing your game script.  Go ahead and rename 'YOURGAME.js', and be sure to update 'index.html' accordingly.  For example, if you called your JavaScript file ZombieBaseball.js, find this line in your .html file:
 
 ```html
 <script src="YOURGAME.js"></script>
@@ -33,4 +33,4 @@ Now let's take alook at your main JavaScript file, the one previosuly name 'YOUR
 
 `L.game.main` is the main entry point of your game.  Object creation and game logic should all start within this function.  Of course, once your game gets larger, you'll probably want to separate your code into multiple pages.  This is entirely possible, as long as your logic begins in the `L.game.main` function.
 
-If all of this made sense to you, then you're ready to move on to the next tutorial: [Creating a Sprite].
+If all of this made sense to you, then you're ready to move on to the next tutorial: [Creating a Sprite](Creating a Sprite).
