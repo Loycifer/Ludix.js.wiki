@@ -12,5 +12,5 @@ Enough reading. Let's go make.
 
 To Create a Sprite (`L.objects.Sprite`), we'll need to load an image into the game.  You can use any image you want, but I think it would be super cute if you used this ghost.
 
-![The Ghost from Project Troubadour](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/ghostLoy.png)
+![The Ghost from Project Troubadour](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/ghost.png)
 
