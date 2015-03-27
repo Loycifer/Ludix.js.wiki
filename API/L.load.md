@@ -15,7 +15,7 @@ This function loads audio files into the engines resource pool.  These files can
 
 #####Syntax
 ```javascript
-L.load.audio(string: fileName[, string: soundName);
+L.load.audio(string: fileName[, string: soundName]);
 ```
 
 #####Parameters
@@ -38,7 +38,7 @@ This function loads an image from a base 64 string.  Due to the nature of most w
 
 #####Syntax
 ```javascript
-L.load.base64Texture(string: base64file[, string: textureName);
+L.load.base64Texture(string: base64file[, string: textureName]);
 ```
 
 #####Parameters
@@ -60,7 +60,7 @@ This function loads image files into the engines resource pool.  This function o
 
 #####Syntax
 ```javascript
-L.load.texture(string: fileName[, string: textureName);
+L.load.texture(string: fileName[, string: textureName]);
 ```
 
 #####Parameters

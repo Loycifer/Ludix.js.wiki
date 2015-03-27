@@ -29,7 +29,7 @@ L.game.resources = function() {
 The texture loading function has the following syntax:
 
 ```javascript
-L.load.texture(string: fileName[, string: textureName);
+L.load.texture(string: fileName[, string: textureName]);
 ```
 
 The first argument, `fileName`, is the name of the image file.  If you're using the lil' ghost, this argument would be `"ghost.png"`.
