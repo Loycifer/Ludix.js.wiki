@@ -25,7 +25,7 @@ To make sure that you've done everything correctly, try running the 'index.html'
 
 ###Understanding the Game Template
 
-Now let's take alook at your main JavaScript file, the one previosuly name 'YOURGAME.js'.  You'll see that this file contains three functions: `L.game.settings`, `L.game.resources`, and `L.game.main`.
+Now let's take alook at your main JavaScript file, the one previosuly named 'YOURGAME.js'.  You'll see that this file contains three functions: `L.game.settings`, `L.game.resources`, and `L.game.main`.
 
 `L.game.settings` is where you can specify the initial setup variables for your game.  This function is called once at the start of your game.
 
