@@ -74,7 +74,7 @@ L.game.main = function() {
 };
 ```
 
-As mentioned before, every scene comes with one layer called "background", in our case accessible via `ghostScene.layers.background`.  But our ghost is not a wallflower, he is in fact the ~~life~~ death of the party.  Thus, we should make a layer specifically for the ghots, and call it "ghostLayer".  We do this using the scene's `.newLayer(string: layerName)` method.  This method will return the created layer, so you can store it in a variable.  On the line after your `ghostScene` declaration, write:
+As mentioned before, every scene comes with one layer called "background", in our case accessible via `ghostScene.layers.background`.  But our ghost is not a wallflower, he is in fact the ~~life~~ death of the party.  Thus, we should make a layer specifically for the ghosts, and call it "ghostLayer".  We do this using the scene's `.newLayer(string: layerName)` method.  This method will return the created layer, so you can store it in a variable.  On the line after your `ghostScene` declaration, write:
 
 ```javascript
     var ghostLayer = ghostScene.addLayer("ghostLayer");
