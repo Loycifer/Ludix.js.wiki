@@ -46,9 +46,9 @@ L.game.resources = function() {
 };
 ```
 
-###Making the Ghost Appear
+###Sir, You're Making a Scene
 
-Now we can finally get to making that darn Sprite, am I right?  We're not loading any more images, so it's time to go to the `main` function.  Find the section that looks like this:
+Now we can finally get to building that darn Sprite... almost.  We're not loading any more images, so it's time to go to the `main` function.  Find the section that looks like this:
 
 ```javascript
 L.game.main = function() {
@@ -58,4 +58,66 @@ L.game.main = function() {
 };
 ```
 
-First we'll need to make a Scene.
+First we'll need to make a Scene.  Creating a scene instance has the following syntax:
+
+```javascript
+new L.objects.Scene(string: sceneName);
+```
+
+Let's create a scene called "ghostScene" in the `main` function, and store it in a variable called `ghostScene`.
+
+```javascript
+L.game.main = function() {
+
+    var ghostScene = L.objects.Scene("ghostScene");
+
+};
+```
+
+As mentioned before, every scene comes with one layer called "background", in our case accessible via `ghostScene.layers.background`.  But our ghost is not a wallflower, he is in fact the ~~life~~ death of the party.  Thus, we should make a layer specifically for the ghots, and call it "ghostLayer".  We do this using the scene's `.newLayer(string: layerName)` method.  This method will return the created layer, so you can store it in a variable.  On the line after your `ghostScene` declaration, write:
+
+```javascript
+    var ghostLayer = ghostScene.addLayer("ghostLayer");
+```
+
+Now we can create the Sprite object and add it to the scene's layer. Note that sprites can also be built before scenes, as they exist independently of each other.  The syntax for creating a sprite is as follows:
+
+```javascript
+new L.objects.Sprite(string: textureName);
+```
+
+The `textureName` argument requires the name you gave the texture upon loading.  Assuming you called the texture "ghost", enter the following line after your `ghostLayer` declaration.
+
+```javascript
+    var tomTheGhost = new L.objects.Sprite("ghost");
+```
+
+The ghost now exists, but not in a dimension we can see.  We still need to add it to one of the scene's layers.  Since the "ghostLayer" layer is the ghost's lair, your next line in the `main` function should be:
+
+```javascript
+    ghostLayer.addObject(tomTheGhost);
+```
+
+Remember, if you haven't stored the layer in a variable, you can still access it with `ghostScene.layers.ghostLayer`.
+
+Now that everything is in place, we can tell the engine to set `ghostScene` as the active scene.  This is done using a scene's `.setScene()` method, so add the following line to the end of your `main` function:
+
+```javascript
+ghostScene.setScene();
+```
+
+Your `main` function should now look like this:
+
+```javascript
+L.game.main = function() {
+
+    var ghostScene = new L.objects.Scene("ghostScene");
+    var ghostLayer = ghostScene.newLayer("ghostLayer");
+
+    var tomTheGhost = new L.objects.Sprite("ghost");
+
+    ghostLayer.addObject(tomTheGhost);
+
+    ghostScene.setScene();
+
+};
