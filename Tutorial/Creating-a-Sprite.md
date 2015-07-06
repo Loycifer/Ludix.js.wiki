@@ -181,6 +181,8 @@ The ghost believes he'd be more frightening if he was a little bit transparent. 
 tomTheGhost.alpha = 0.5;
 ```
 
-Run 'index.html', and your ghost should be fading into the purple.
+Run 'index.html', and your ghost should be fading into the purple.  You should end up with something looking like this:
+
+![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite-1.png)
 
 There you have it: a large, upside down, transparent ghost.  Not the best game in the world, but a solid start.  You should now know how to load an image, create a Sprite, and use the Sprite's `.x`, `.y`, `.handle`, `.angle`, `.scale`, and `.alpha` properties.
