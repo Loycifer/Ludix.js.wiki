@@ -121,6 +121,7 @@ L.game.main = function() {
     ghostScene.setScene();
 
 };
+```
 
 With your scene built and set, try running the 'index.html' file.  If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
 
