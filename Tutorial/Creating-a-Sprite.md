@@ -123,6 +123,37 @@ L.game.main = function() {
 };
 ```
 
-With your scene built and set, try running the 'index.html' file.  If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
+With your scene built and set, try running the 'index.html' file.  (The load screen can be skipped by pressing 'esc' at any time after the resources have loaded.) If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
 
 ![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite.png)
+
+###Upside down. Boy, you turn me.
+
+The ghost says he'll haunt us if we don't move him to the center of the screen.  We can do this by altering the ghost's `.x` and `.y` properties.  If you've left the game's resolution at 900x600, the center coordinates are 450 and 300.  Insert the following lines at any point after the creation of the Sprite:
+
+```javascript
+tomTheGhost.x = 450;
+tomTheGhost.y = 300;
+```
+
+Alternatively, you can get the game's internal resolution using 'L.system.width' and 'L.system.height', in which case your code would look like this:
+
+```javascript
+tomTheGhost.x = L.system.width/2;
+tomTheGhost.y = L.system.height/2;
+```
+
+Run the 'index.html' file, and you'll notice that the ghost appears to be in the bottom right quadrant of the screen, even though we clearly gave him the correct coordinates.  This is because the ghost is being "held" by his `(0,0)` coordinate.  Commonly, you will want to hold a sprite near its center or at its feet.  This can be done by setting the Sprite's `.handle.x` and `.handle.y` properties.  The middle of the ghost's body is around `(93,99)`.  Insert these lines after the previous:
+
+```javascript
+tomTheGhost.handle.x = 93;
+tomTheGhost.handle.y = 99;
+```
+
+Run 'index.html' again, and you should see the ghost sitting smack-dab in the middle of everything.
+
+A Sprite's `.angle` property specifies by how many radians the Sprite should be rotated around its handle.  With the ghost's handle set at the middle of his body, we can rotate him around his axis.  Let's turn the ghost upside down, and hope his sheet doesn't fall off.  Set the ghost's angle to Pi (180 degrees) like so:
+
+```javascript
+tomTheGhost.angle = Math.PI;
+```
