@@ -123,7 +123,7 @@ L.game.main = function() {
 };
 ```
 
-With your scene built and set, try running the 'index.html' file.  (The load screen can be skipped by pressing 'esc' at any time after the resources have loaded.) If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
+With your scene built and set, save your changes and try running the 'index.html' file. (The load screen can be skipped by pressing 'esc' at any time after the resources have loaded.) If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
 
 ![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite.png)
 
@@ -143,7 +143,7 @@ tomTheGhost.x = L.system.width/2;
 tomTheGhost.y = L.system.height/2;
 ```
 
-Run the 'index.html' file, and you'll notice that the ghost appears to be in the bottom right quadrant of the screen, even though we clearly gave him the correct coordinates.  This is because the ghost is being "held" by his `(0,0)` coordinate.  Commonly, you will want to hold a sprite near its center or at its feet.  This can be done by setting the Sprite's `.handle.x` and `.handle.y` properties.  The middle of the ghost's body is around `(93,99)`.  Insert these lines after the previous:
+Save and run the 'index.html' file, and you'll notice that the ghost appears to be in the bottom right quadrant of the screen, even though we clearly gave him the correct coordinates.  This is because the ghost is being "held" by his `(0,0)` coordinate.  Commonly, you will want to hold a sprite near its center or at its feet.  This can be done by setting the Sprite's `.handle.x` and `.handle.y` properties.  The middle of the ghost's body is around `(93,99)`.  Insert these lines after the previous:
 
 ```javascript
 tomTheGhost.handle.x = 93;
@@ -157,3 +157,30 @@ A Sprite's `.angle` property specifies by how many radians the Sprite should be 
 ```javascript
 tomTheGhost.angle = Math.PI;
 ```
+
+Run 'index.html', and you should see an upside down ghost.
+
+Now the ghost is complaining that he's too small, so let's increase his stage presence.  A Sprite's scale can be set directly using the `.scale.x` and `.scale.y` properties, or by calling the `.setScale(scale)` method.  Try typing:
+
+```javascript
+tomTheGhost.scale.x = 2;
+tomTheGhost.scale.y = 2;
+```
+
+or
+
+```javascript
+tomTheGhost.setScale(2);
+```
+
+Run 'index.html' to make sure your ghost has doubled in size.
+
+The ghost believes he'd be more frightening if he was a little bit transparent.  Lucky for him, we can accomplish just that by setting his `.alpha` property to a number between 0 (fully transparent) and 1 (fully opaque).  Let's make the ghost halfway transparent by typing the following:
+
+```javascript
+tomTheGhost.alpha = 0.5;
+```
+
+Run 'index.html', and your ghost should be fading into the purple.
+
+There you have it: a large, upside down, transparent ghost.  Not the best game in the world, but a solid start.  You should now know how to load an image, create a Sprite, and use the Sprite's `.x`, `.y`, `.handle`, `.angle`, `.scale`, and `.alpha` properties.
