@@ -1,3 +1,7 @@
+- [Preparing Your Game Folder](#preparing-your-game-folder)
+- [Understanding the Game Template](#understanding-the-game-template)
+
+
 ###Preparing Your Game Folder
 
 
