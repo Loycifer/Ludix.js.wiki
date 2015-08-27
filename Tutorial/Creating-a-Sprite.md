@@ -217,4 +217,4 @@ L.game.main = function() {
 };
 ```
 
-Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company.  When you're ready to put a little life in our dead friend, continue on to [The .update(dt) Method](the-updatedt-method).
+Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company.  When you're ready to put a little life in our dead friend, continue on to [The .update(dt) Method](The-.update(dt)-Method).
