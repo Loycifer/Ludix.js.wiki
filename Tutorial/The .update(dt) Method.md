@@ -1,8 +1,13 @@
+- [Is Delta-Time Like Hammer-Time?](#is-delta-time-like-hammer-time)
+- [Walk This Way](#walk-this-way)
+- [Don't Let Him Escape](#dont-let-him-escape)
+- [We All Float Down Here](#we-all-float-down-here)
+
 ###Is Delta-Time Like Hammer-Time?
 
 No, why would you think that?  In mathematics, Delta represents change, so Delta-Time means "change in time".  In the context of a game loop, Delta-Time or `dt` is the amount of time that has passed between the current frame and the previous frame.  This number is useful in systems like JavaScript, where the frame rate is variable instead of fixed.
 
-In Ludix.js, `dt` is given in number of seconds.  Hence, if you want a Sprite to move right at 20 pixels per second, you need to increase its .x property by `20 * dt` in the Sprite's `.update(dt)` method.
+In Ludix.js, `dt` is given in number of seconds.  Hence, if you want a Sprite to move right at 20 pixels per second, you need to increase its `.x` property by `20 * dt` in the Sprite's `.update(dt)` method.
 
 
 
@@ -131,7 +136,7 @@ if ((this.x > L.system.width-100 && this.speed > 0)
 }
 ```
 
-If all went well, your ghost should be running from left to right.  Your `main` function should now look something like this:
+If all went well, your ghost should be properly running back and forth.  Your `main` function should now look something like this:
 
 ```javascript
 L.game.main = function() {
@@ -163,3 +168,5 @@ L.game.main = function() {
 
 };
 ```
+
+###We All Float Down Here
