@@ -183,8 +183,9 @@ Now we'll need to update the timer on every loop, so add the following line to t
 this.sinTimer += dt;
 ```
 
-The Sprite's `.offset.y` property would be the best place to implement the sine wave.  This allows us to offset the Sprite's y position without changing the `.y` property.  The formula we want to use is `sin(time * Pi * 2 / cyclesPerSecond) * amplitude`.  So, to have our ghost float 100 pixels up and down every 3 second, add the following line to the end of the update function:
+The Sprite's `.offset.y` property would be the best place to implement the sine wave.  This allows us to offset the Sprite's y position without changing the `.y` property.  The formula we want to use is `sin(time * Pi * 2 / cyclesPerSecond) * amplitude`.  So, to have our ghost float 50 pixels up and down every 3 second, add the following line to the end of the update function:
 
 ```javascript
-this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 100;
+this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 50;
 ```
+
