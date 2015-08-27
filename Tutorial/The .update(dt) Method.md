@@ -170,3 +170,21 @@ L.game.main = function() {
 ```
 
 ###We All Float Down Here
+
+Walking left and right is pretty fancy, but not exactly what one would call scary.  What our ghost really needs is a sine wave to follow.  To use a sine wave, we'll need to keep track of time passed, so let's give the ghost a new property and set to 0:
+
+```javascript
+tomTheGhost.sinTimer = 0;
+```
+
+Now we'll need to update the timer on every loop, so add the following line to the end of the update function:
+
+```javascript
+this.sinTimer += dt;
+```
+
+The Sprite's `.offset.y` property would be the best place to implement the sine wave.  This allows us to offset the Sprite's y position without changing the `.y` property.  The formula we want to use is `sin(time * Pi * 2 / cyclesPerSecond) * amplitude`.  So, to have our ghost float 100 pixels up and down every 3 second, add the following line to the end of the update function:
+
+```javascript
+this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 100;
+```
