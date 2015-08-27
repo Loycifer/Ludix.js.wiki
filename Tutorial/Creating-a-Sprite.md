@@ -192,7 +192,7 @@ Run 'index.html', and your ghost should be fading into the purple.  You should e
 
 ![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite-1.png)
 
-You should have a large, upside down, transparent ghost, and a `main` function that looks like this:
+If your ghost isn't upside down, transparent, large, and in charge, check to see if your `main` function looks similar to this:
 
 ```javascript
 
@@ -217,4 +217,4 @@ L.game.main = function() {
 };
 ```
 
-  Not the best game in the world, but a solid start.  You should now know how to load an image, create a Sprite, and use the Sprite's `.x`, `.y`, `.handle`, `.angle`, `.scale`, and `.alpha` properties.
+Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company.  When you're ready to put a little life in our dead friend, continue on to [The .update(dt) Method](the-updatedt-method).
