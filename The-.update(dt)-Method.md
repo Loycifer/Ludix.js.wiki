@@ -5,7 +5,7 @@
 
 ###Is Delta-Time Like Hammer-Time?
 
-No, why would you think that?  In mathematics, Delta represents change, so Delta-Time means "change in time".  In the context of a game loop, Delta-Time or `dt` is the amount of time that has passed between the current frame and the previous frame.  This number is useful in systems like JavaScript, where the frame rate is variable instead of fixed.
+No, why would you think that?  In mathematics, the Delta symbol represents change, so Delta-Time means "change in time".  In the context of a game loop, Delta-Time or `dt` is the amount of time that has passed between the current frame and the previous frame.  This number is useful in systems like JavaScript, where the frame rate is variable instead of fixed.
 
 In Ludix.js, `dt` is given in number of seconds.  Hence, if you want a Sprite to move right at 20 pixels per second, you need to increase its `.x` property by `20 * dt` in the Sprite's `.update(dt)` method.
 
