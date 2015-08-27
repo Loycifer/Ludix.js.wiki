@@ -1,3 +1,8 @@
+- [The Structure of a Ludix Game](#the-structure-of-a-ludix-game)
+- [Loading Your Image](#loading-your-image)
+- [Sir, You're Making a Scene](#sir-youre-making-a-scene)
+- [Upside down. Boy, you turn me.](#upside-down-boy-you-turn-me)
+
 ###The Structure of a Ludix Game
 
 Before we create a Sprite (`L.objects.Sprite`), we need to take a look at two other objects imperative to the workings of Ludix.js: Scenes (`L.objects.Scene`) and Layers (`L.objects.Layer`).
