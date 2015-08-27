@@ -11,7 +11,7 @@ Before we create a Sprite (`L.objects.Sprite`), we need to take a look at two ot
 
 Scenes are the most basic building block in Ludix.  If you want anything to appear in your game, it needs to be on a Layer in a Scene. Scenes can be anything: a single picture, a title menu, a single level, a parser for all levels, etc.  The Ludix load screen is also a Scene.  Your game can have an unlimited number of Scenes, and only one Scene will be active at any given moment.
 
-Each Scene is made up of Layers, much like common image editing software supports multiple layers in a document.  Scenes can contain an infinite number of Layers, though too many active Layers may significantly slow down your game.  All game objects that are visible, clickable, or updatable should be added to a Layer.  Newly created Scenes contain one layer called `background`, and when Layers are added to a Scene, they appear above existing Layers.  One Layer can exist in multiple Scenes, and the order of the Layers can be changed at any time.  Layers can even contain more Layers; however, nested Layers can not have their own scroll rate or zoom rate.
+Each Scene is made up of Layers, much like how common image editing software supports multiple layers in a document.  Scenes can contain an infinite number of Layers, though too many active Layers may significantly slow down your game.  All game objects that are visible, clickable, or updatable should be added to a Layer.  Newly created Scenes contain one layer called `background`, and when Layers are added to a Scene, they appear above existing Layers.  One Layer can exist in multiple Scenes, and the order of the Layers can be changed at any time.  Layers can even contain more Layers; however, nested Layers can not have their own scroll rate or zoom rate.
 
 Enough reading. Let's go make.
 
@@ -192,4 +192,29 @@ Run 'index.html', and your ghost should be fading into the purple.  You should e
 
 ![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite-1.png)
 
-There you have it: a large, upside down, transparent ghost.  Not the best game in the world, but a solid start.  You should now know how to load an image, create a Sprite, and use the Sprite's `.x`, `.y`, `.handle`, `.angle`, `.scale`, and `.alpha` properties.
+You should have a large, upside down, transparent ghost, and a `main` function that looks like this:
+
+```javascript
+
+L.game.main = function() {
+
+    var ghostScene = new L.objects.Scene("ghostScene");
+    var ghostLayer = ghostScene.newLayer("ghostLayer");
+
+    var tomTheGhost = new L.objects.Sprite("ghost");
+	tomTheGhost.x = L.system.width/2;
+	tomTheGhost.y = L.system.height/2;
+	tomTheGhost.handle.x = 93;
+	tomTheGhost.handle.y = 99;
+	tomTheGhost.angle = Math.PI;
+	tomTheGhost.setScale(2);
+	tomTheGhost.alpha = 0.5;
+
+    ghostLayer.addObject(tomTheGhost);
+
+    ghostScene.setScene();
+
+};
+```
+
+  Not the best game in the world, but a solid start.  You should now know how to load an image, create a Sprite, and use the Sprite's `.x`, `.y`, `.handle`, `.angle`, `.scale`, and `.alpha` properties.
