@@ -29,7 +29,7 @@ Now let's take alook at your main JavaScript file, the one previosuly named 'YOU
 
 `L.game.settings` is where you can specify the initial setup variables for your game.  This function is called once at the start of your game.
 
-`L.game.resources` is where you can load images and sound files into your game.  This function is called once during the first load screen.  Resources loaded in this function contribute to the load screen's progress check.  This ensures that all your resources have been properly loaded before your code attempts to build objects with them.
+`L.game.resources` is where you can load images, sound, and *.ini files into your game.  This function is called once during the first load screen.  Resources loaded in this function contribute to the load screen's progress check.  This ensures that all your resources have been properly loaded before your code attempts to build objects with them.
 
 `L.game.main` is the main entry point of your game.  Object creation and game logic should all start within this function.  Of course, once your game gets larger, you'll probably want to separate your code into multiple pages.  This is entirely possible, as long as your logic begins in the `L.game.main` function.
 
