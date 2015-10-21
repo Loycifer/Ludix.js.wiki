@@ -38,3 +38,13 @@ Now let's take alook at your main JavaScript file, the one previosuly named 'YOU
 `L.game.main` is the main entry point of your game.  Object creation and game logic should all start within this function.  Of course, once your game gets larger, you'll probably want to separate your code into multiple pages.  This is entirely possible, as long as your logic begins in the `L.game.main` function.
 
 If all of this made sense to you, then you're ready to move on to the next tutorial: [Creating a Sprite](Creating a Sprite).
+
+
+###Review
+
+- Download the Ludix.js repository.
+- Everything you need is in the `build` folder
+- Rename `YOURGAME.js`, and update the reference in `index.html`
+- Specify settings in function `L.game.settings`
+- Load resources in function `L.game.resources`
+- Start game logic in function `L.game.main`
