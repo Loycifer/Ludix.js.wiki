@@ -189,3 +189,38 @@ The Sprite's `.offset.y` property would be the best place to implement the sine 
 this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 50;
 ```
 
+Save and run the script.  Your ghost should by busting out a sine wave like nobody's business.  Your `main` function should look like this:
+
+```javascript
+L.game.main = function() {
+
+    var ghostScene = new L.objects.Scene("ghostScene");
+    var ghostLayer = ghostScene.newLayer("ghostLayer");
+
+    var tomTheGhost = new L.objects.Sprite("ghost");
+	tomTheGhost.x = 100;
+	tomTheGhost.y = L.system.height/2;
+	tomTheGhost.handle.x = 93;
+	tomTheGhost.handle.y = 99;
+	tomTheGhost.speed = 200;
+	tomTheGhost.sinTimer = 0;
+
+	tomTheGhost.update = function(dt) {
+		this.x += this.speed * dt;
+		if ((this.x > L.system.width-100 && this.speed > 0)
+			|| (this.x < 100 && this.speed < 0))
+		{
+			this.speed *= -1;
+			this.flipHorizontal();
+
+		}
+		this.sinTimer += dt;
+		this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 50;
+	}
+
+    ghostLayer.addObject(tomTheGhost);
+
+    ghostScene.setScene();
+
+};
+```
