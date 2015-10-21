@@ -43,8 +43,9 @@ If all of this made sense to you, then you're ready to move on to the next tutor
 ###Review
 
 - Download the Ludix.js repository.
-- Everything you need is in the `build` folder
+- Everything you need is in the `build` folder, feel free to rename it
 - Rename `YOURGAME.js`, and update the reference in `index.html`
+- Resources belong in sub-folders of the `resources` folder
 - Specify settings in function `L.game.settings`
 - Load resources in function `L.game.resources`
 - Start game logic in function `L.game.main`
