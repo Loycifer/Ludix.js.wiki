@@ -2,6 +2,7 @@
 - [Loading Your Image](#loading-your-image)
 - [Sir, You're Making a Scene](#sir-youre-making-a-scene)
 - [Upside down. Boy, you turn me.](#upside-down-boy-you-turn-me)
+- [Review](#review)
 
 ###The Structure of a Ludix Game
 
@@ -218,3 +219,21 @@ L.game.main = function() {
 ```
 
 Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company.  When you're ready to put a little life in our dead friend, continue on to the next tutorial: [The .update(dt) Method](The-.update(dt)-Method).
+
+###Review
+
+- Load an image with `L.load.texture(string: fileName, string: textureName)`
+- Create a new Scene with `new L.objects.Scene(string: sceneName)`
+- Add a new Layer to a scene with `someScene.newLayer(string: layerName)`
+- Create a new Sprite with `new L.objects.Sprite(string: textureName)`
+- Add an object to a Layer with `someLayer.addObject(someObject)`
+- Set a scene to active with `someScene.setScene()`
+- Set a Sprite's position with its `.x` and `.y` properties
+- Set a Sprite's handle position with its `.handle.x` and `.handle.y` properties
+- Set a Sprite's angle (in radians) with its `.angle` property
+- Set a Sprite's scale with `.scale.x` and `.scale.y` or by using `.setScale(number: scale)`
+- Set a Sprite's opacity with its `.alpha` property
+
+Previous | Next
+---|---:
+[Creating a Sprite](Creating a Sprite)|[The .update(dt) Method](The-.update(dt)-Method)
