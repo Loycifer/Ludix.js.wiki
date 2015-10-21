@@ -48,3 +48,7 @@ If all of this made sense to you, then you're ready to move on to the next tutor
 - Specify settings in function `L.game.settings`
 - Load resources in function `L.game.resources`
 - Start game logic in function `L.game.main`
+
+Previous | Next
+---|---:
+nothing|[Creating a Sprite](Creating a Sprite)
