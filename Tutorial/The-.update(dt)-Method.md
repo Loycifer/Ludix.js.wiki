@@ -124,7 +124,7 @@ if ((this.x > L.system.width-100 && this.speed > 0)
 }
 ```
 
-Let's also make him stop moonwalking.  You can make the ghost turn around by using the Sprite's `.flipHorizontal()` method.  Add it into the `if` statement:
+Let's also make him stop moonwalking.  You can flip a Sprite around by using its `.flipHorizontal()` and `.flipVertical()`methods.  Make the ghost turn around by using the `.flipHorizontal()` method.  Add it into the `if` statement:
 
 ```javascript
 if ((this.x > L.system.width-100 && this.speed > 0)
@@ -132,7 +132,6 @@ if ((this.x > L.system.width-100 && this.speed > 0)
 {
 	this.speed *= -1;
 	this.flipHorizontal();
-
 }
 ```
 
@@ -158,7 +157,6 @@ L.game.main = function() {
 		{
 			this.speed *= -1;
 			this.flipHorizontal();
-
 		}
 	}
 
@@ -212,7 +210,6 @@ L.game.main = function() {
 		{
 			this.speed *= -1;
 			this.flipHorizontal();
-
 		}
 		this.sinTimer += dt;
 		this.offset.y = Math.sin(this.sinTimer * Math.PI * 2/3) * 50;
@@ -224,3 +221,15 @@ L.game.main = function() {
 
 };
 ```
+
+Play around with the numbers if you want, and when you're ready, continue on to MOUSE INPUT (coming soon).
+
+###Review
+
+- Delta-Time (`dt`) is the number of seconds since the previous frame
+- An object's `.update` method runs once per frame
+- Edit an object's update method with `someObject.update = function(dt) {...}`
+- Give an object a `.speed` property, and update its speed with `this.x += this.speed*dt`
+- Flip a Sprite using its `.flipHorizontal()` and `.flipVertical()` methods
+- Keep track of time passed by adding `dt` to a custom timer value
+- Use a Sprite's `.offset.x` and `.offset.y` properties to alter its position around an anchor position
