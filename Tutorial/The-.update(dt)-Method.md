@@ -229,7 +229,11 @@ Play around with the numbers if you want, and when you're ready, continue on to 
 - Delta-Time (`dt`) is the number of seconds since the previous frame
 - An object's `.update` method runs once per frame
 - Edit an object's update method with `someObject.update = function(dt) {...}`
-- Give an object a `.speed` property, and update its speed with `this.x += this.speed*dt`
+- Give an object a `.speed` property, and update its position with `this.x += this.speed*dt`
 - Flip a Sprite using its `.flipHorizontal()` and `.flipVertical()` methods
 - Keep track of time passed by adding `dt` to a custom timer value
 - Use a Sprite's `.offset.x` and `.offset.y` properties to alter its position around an anchor position
+
+Previous | Next
+---|---:
+[Creating a Sprite](Creating a Sprite)|Bothing Yet
