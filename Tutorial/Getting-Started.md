@@ -51,4 +51,4 @@ If all of this made sense to you, then you're ready to move on to the next tutor
 
 Previous | Next
 ---|---:
-nothing|[Creating a Sprite](Creating a Sprite)
+[Tutorial](Tutorial)|[Creating a Sprite](Creating a Sprite)
