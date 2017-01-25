@@ -1,1 +1,1 @@
-Desc
+The API is quite incomplete, but head over to the [Tutorial](https://github.com/Loycifer/Ludix.js/wiki/Tutorial) to learn the basics of Ludix.js.
