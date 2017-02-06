@@ -1,0 +1,6 @@
+- L.keyboard.Keymap(...)
+  - Instance Methods
+    - .bindKey(...)
+    - .bindKeyCode(...)
+    - .doKeyDown(...)
+    - .doKeyUp(...)
