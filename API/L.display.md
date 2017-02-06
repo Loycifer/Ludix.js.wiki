@@ -1,0 +1,6 @@
+- L.display
+  - Properties
+    - .height
+    - .width
+  - Methods
+    - .autoResize()
