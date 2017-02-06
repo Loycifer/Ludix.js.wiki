@@ -13,7 +13,7 @@
   * **[.load](L.load)** *namespace*
   * **[.mouse](L.mouse)** *namespace*
   * **.objects** *namespace*
-    * **.Camera()** *class*
+    * **[.Camera()](L.objects.Camera)** *class*
     * **[.Layer()](L.objects.Layer)** *class*
     * **.Music()** *class*
     * **[.Scene()](L.objects.Scene)** *class*

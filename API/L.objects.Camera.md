@@ -1,0 +1,18 @@
+- L.objects.Camera(...)
+  - Instance Properties
+    - .angle
+    - .focalLength
+    - .pitch
+    - .x
+    - .y
+    - .yaw
+    - .z
+    - .zoom
+  - Instance Methods
+    - .followObject(...)
+    - .getViewAngle()
+    - .setViewAngle(...)
+    - .setXY(...)
+    - .setXYZ(...)
+    - .update(...)
+
