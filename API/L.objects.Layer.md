@@ -1,0 +1,22 @@
+- L.objects.Layer(...)
+  - Instance Properties
+    - .isClickable
+    - .layerAlpha
+    - .name
+    - .objects
+    - .scrollRateX
+    - .scrollRateY
+    - .sortBy
+    - .sortOrder
+    - .sorted
+    - .targetContext
+    - .updating
+    - .visible
+  - Instance Methods
+    - .addObject(...)
+    - .addObjects(...)
+    - .autoDraw(...)
+    - .autoUpdate(...)
+    - .draw(...)
+    - .handleClick(...)
+    - .update(...)
