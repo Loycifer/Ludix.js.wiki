@@ -8,7 +8,7 @@
 * **L** *namespace*
   * **.audio** *namespace*
   * **[.display](L.display)** *namespace*
-  * **.keyboard** *namespace*
+  * **[.keyboard](L.keyboard)** *namespace*
     * **.Keymap()** *class*
   * **[.load](L.load)** *namespace*
   * **[.mouse](L.mouse)** *namespace*

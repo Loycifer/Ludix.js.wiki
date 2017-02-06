@@ -1,0 +1,9 @@
+- L.keyboard
+  - Classes
+    - .Keymap()
+  - Properties
+    - .state
+  - Methods
+    - .isKeyDown(...)
+    - .keyCodeFromString(...)
+    - .reset()
