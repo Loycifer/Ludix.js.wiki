@@ -19,25 +19,25 @@
     - [.y](#y)
     - [.z](#z)
   - [Instance Methods](#instance-methods)
-    - .autoDraw(...)
-    - .centerHandle()
-    - .draw(...)
-    - .drawBoundingBox(...)
-    - .flipHorizontal(...)
-    - .flipVertical(...)
-    - .getScreenX()
-    - .getScreenY()
-    - .getVertices()
-    - .getX()
-    - .getY()
-    - .handleClick(...)
-    - .isClickedPrecise(...)
-    - .multiplyScale(...)
-    - .onClick(...)
-    - .pushPosition(...)
-    - .setHandle(...)
-    - .setScale(...)
-    - .update(...)
+    - [.autoDraw(...)](#autodraw)
+    - [.centerHandle()](#centerhandle)
+    - [.draw(...)](#draw)
+    - [.drawBoundingBox(...)](#drawboundingbox)
+    - [.flipHorizontal(...)](#fliphorizontal)
+    - [.flipVertical(...)](#flipvertical)
+    - [.getScreenX()](#getscreenx)
+    - [.getScreenY()](#getscreeny)
+    - [.getVertices()](#getvertices)
+    - [.getX()](#getx)
+    - [.getY()](#gety)
+    - [.handleClick(...)](#handleclick)
+    - [.isClickedPrecise(...)](#isclickedprecise)
+    - [.multiplyScale(...)](#multiplyscale)
+    - [.onClick(...)](#onclick)
+    - [.pushPosition(...)](#pushposition)
+    - [.setHandle(...)](#sethandle)
+    - [.setScale(...)](#setscale)
+    - [.update(...)](#update)
 
 ---
 
@@ -528,7 +528,10 @@ sprite.getVertices();
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
-var heroVerticesArray = hero.getVertices();
+var heroVerts = hero.getVertices();
+var heroX0 = heroVerts[0][0];
+var heroY0 = heroVerts[0][1];
+var heroX2 = heroVerts[2][0];
 ```
 
 [Back to top](#top)
@@ -565,6 +568,191 @@ sprite.getY();
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 var heroWorldY = hero.getY();
+```
+
+[Back to top](#top)
+
+---
+####.handleClick(...)
+This method tests whether a mouse click has landed on a non-transparent pixel of the Sprite.  If the method determines that the Sprite has been clicked, it calls the Sprite's `.onClick(...)` method.  The method will not do anything if the Sprite's `.isClickable` property has been set to `false`.  This method should not be called manually.
+
+#####Syntax
+```javascript
+sprite.handleClick(float: mouseX, float: mouseY, event: e);
+```
+#####Parameters
+- **mouseX** - *Required.* The x-coordinate of the mouse click.
+- **mouseY** - *Required.* The y-coordinate of the mouse click.
+- **e** - *Required.* The mouse event associated with the mouse click.
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.handleClick(20,30,e);
+```
+
+[Back to top](#top)
+
+---
+####.isClickedPrecise(...)
+This method returns `true` if the supplied coordinates land on a non-transparent pixel within the Sprite.  Can be called manually to test if any part of the Sprite is occupying a specific screen coordinate.
+
+#####Syntax
+```javascript
+sprite.isClickedPrecise(float: mouseX, float: mouseY);
+```
+#####Parameters
+- **mouseX** - *Required.* The x-coordinate to test.
+- **mouseY** - *Required.* The y-coordinate to test.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var isHeroTouchingOrigin = hero.isClickedPrecise(0,0);
+```
+
+[Back to top](#top)
+
+---
+####.multiplyScale(...)
+This method multiplies the Sprite's `.scale.x` and `.scale.y` by the supplied factor.
+
+#####Syntax
+```javascript
+sprite.multiplyScale(float: scalar);
+```
+#####Parameters
+- **mouseX** - *Required.* The number by which to multiply the Sprite's scale.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.multiplyScale(0.3);
+```
+
+[Back to top](#top)
+
+---
+####.onClick(...)
+This method is called if the Sprite determines it has been clicked on.  This method must be overwritten with the appropriate function.
+
+#####Syntax
+```javascript
+sprite.onClick(float: mouseX, float: mouseY, event: e);
+```
+#####Parameters
+- **mouseX** - *Optional.* The x-coordinate of the mouse click.
+- **mouseY** - *Optional.* The y-coordinate of the mouse click.
+- **e** - *Optional.* The associated mouse event.
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.onClick = function(mouseX, mouseY, e){
+    if (mouseX < 500)
+    {
+	this.x += 10;
+    }
+    else {
+	alert("I can't move!");
+    {
+}
+```
+
+[Back to top](#top)
+
+---
+####.pushPosition(...)
+This method overwrites the supplied object's position with the Sprite's position.
+
+#####Syntax
+```javascript
+sprite.pushPosition(object: obj, bool: pushOffset);
+```
+#####Parameters
+- **obj** - *Required.* The object to which the Sprite's position should be pushed.
+- **pushOffset** - *Optional.* Controls whether the supplied object should also inherit the Sprite's offset values.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var hat = new L.objects.Sprite('hatTexture');
+hero.pushPosition(hat, false);
+```
+
+[Back to top](#top)
+
+---
+####.setHandle(...)
+This method sets the Sprite's handle to the supplied coordinates.  Setting `x` and `y` to `0` sets the handle at the top-left corner of the Sprite.
+
+#####Syntax
+```javascript
+sprite.setHandle(float: x, float: y);
+```
+#####Parameters
+- **x** - *Required.* The desired x-coordinate of the handle.
+- **y** - *Required.* The desired y-coordinate of the handle.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.setHandle(0, 30);
+```
+
+[Back to top](#top)
+
+---
+####.setScale(...)
+This method sets the Sprite's `scale.x` and `scale.y` properties to the supplied number.
+
+#####Syntax
+```javascript
+sprite.setScale(float: scale);
+```
+#####Parameters
+- **scale** - *Required.* The desired scale of the Sprite.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.setScale(1.5);
+```
+
+[Back to top](#top)
+
+---
+####.update(...)
+This method is called once per frame.  It must be overwritten with an appropriate function.
+
+#####Syntax
+```javascript
+sprite.update(float: dt);
+```
+#####Parameters
+- **dt** - *Required.* The number of seconds that have passed since the last frame.
+
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.update = function(dt) {
+    this.x += 30*dt; //Move right 30 pixels per second
+    this.y += 4*dt; //Move down 4 pixels per second.
+}
 ```
 
 [Back to top](#top)
