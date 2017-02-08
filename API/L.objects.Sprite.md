@@ -1,11 +1,11 @@
-- L.objects.Sprite(...)
-  - Instance Properties
-    - .alpha
-    - .angle
-    - .center.x
-    - .center.y
-    - .handle.x
-    - .handle.y
+- [L.objects.Sprite(...)](#lobjectssprite)
+  - [Instance Properties](#instance-properties)
+    - [.alpha](#alpha)
+    - [.angle](#angle)
+    - [.center.x](#centerx)
+    - [.center.y](#centery)
+    - [.handle.x](#handlex)
+    - [.handle.y](#handley)
     - .height
     - .isClickable
     - .onClick
