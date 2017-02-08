@@ -6,19 +6,18 @@
     - [.center.y](#centery)
     - [.handle.x](#handlex)
     - [.handle.y](#handley)
-    - .height
-    - .isClickable
-    - .onClick
-    - .offset.x
-    - .offset.y
-    - .scale.x
-    - .scale.y
-    - .texture
-    - .visible
-    - .width
-    - .x
-    - .y
-    - .z
+    - [.height](#height)
+    - [.isClickable](#isclickable)
+    - [.offset.x](#offsetx)
+    - [.offset.y](#offsety)
+    - [.scale.x](#scalex)
+    - [.scale.y](#scaley)
+    - [.texture](#texture)
+    - [.visible](#visible)
+    - [.width](#width)
+    - [.x](#x)
+    - [.y](#y)
+    - [.z](#z)
   - Instance Methods
     - .autoDraw(...)
     - .centerHandle()
@@ -34,6 +33,7 @@
     - .handleClick(...)
     - .isClickedPrecise(...)
     - .multiplyScale(...)
+    - .onClick(...)
     - .pushPosition(...)
     - .setHandle(...)
     - .setScale(...)
@@ -156,3 +156,193 @@ float
 var hero = new L.objects.Sprite('heroTexture');
 hero.handle.y = hero.center.y; //Centers the y-coordinate of the Sprite's handle
 ```
+
+[Back to top](#top)
+
+---
+
+####.height
+Holds the height in pixels of the Sprite object. The Sprite inherits its height value from the texture during construction.  If this fails, the height value remains '0' and may have to be set manually.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroHeight = hero.height;
+```
+
+[Back to top](#top)
+
+---
+
+####.isClickable
+Determines whether the Sprite should respond to mouse clicks.  Default value is `true`.
+
+#####Type
+boolean
+
+#####Example
+```javascript
+var unresponsiveHero = L.objects.Sprite('heroTexture');
+unresponsiveHero.isClickable = false;
+```
+[Back to top](#top)
+
+---
+####.offset.x
+Holds the x-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's x position without overwriting its x-coordinate.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.offset.x = 100; //The hero appears 100 pixels to the right of his x position
+```
+
+[Back to top](#top)
+
+---
+####.offset.y
+Holds the y-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's y position without overwriting its y-coordinate.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.offset.y = 100; //The hero appears 100 pixels lower than his x position
+```
+
+[Back to top](#top)
+
+---
+
+####.scale.x
+Holds the factor of the Sprite's width.  The default value of `1` keeps the Sprite at its original width.  Lower values compress the Sprite horizontally, while higher values stretch the Sprite horizontally.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.scale.x = 2; //The hero's apparent width is doubled
+```
+
+[Back to top](#top)
+
+---
+
+####.scale.y
+Holds the factor of the Sprite's height.  The default value of `1` keeps the Sprite at its original height.  Lower values compress the Sprite vertically, while higher values stretch the Sprite vertically.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.scale.y = 2; //The hero's apparent height is doubled
+```
+
+[Back to top](#top)
+
+---
+
+####.texture
+Holds a reference to the Sprite's texture. Can be changed manually.  When manually changing a texture, the Sprite's dimensions may have to be manually updated as well.
+
+#####Type
+object | image
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.texture = L.textures['poisonedHeroTexture'];
+```
+
+[Back to top](#top)
+
+---
+####.visible
+Determines whether the Sprite should be visible or invisible.  The default value is `true`.
+
+#####Type
+boolean
+
+#####Example
+```javascript
+var invisibleHero = L.objects.Sprite('heroTexture');
+invisibleHere.visible = false;
+```
+[Back to top](#top)
+
+---
+
+####.width
+Holds the width in pixels of the Sprite object. The Sprite inherits its width value from the texture during construction.  If this fails, the width value remains '0' and may have to be set manually.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroWidth = hero.width;
+```
+
+[Back to top](#top)
+
+---
+
+####.x
+Holds the value of the Sprite's global x coordinate.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.x = 500;
+```
+
+[Back to top](#top)
+
+---
+####.y
+Holds the value of the Sprite's global y coordinate.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.y = 300;
+```
+
+[Back to top](#top)
+
+---
+
+####.z
+Holds the value of the Sprite's z coordinate.  This can be used for sorting the order of Sprites.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.z = 4;
+```
+
+[Back to top](#top)
+
+---
