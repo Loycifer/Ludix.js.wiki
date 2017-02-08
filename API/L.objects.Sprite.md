@@ -18,7 +18,7 @@
     - [.x](#x)
     - [.y](#y)
     - [.z](#z)
-  - Instance Methods
+  - [Instance Methods](#instance-methods)
     - .autoDraw(...)
     - .centerHandle()
     - .draw(...)
@@ -66,7 +66,7 @@ var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 
 ###.alpha
 
-Holds the alpha value of the Sprite object.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
+Holds the alpha value of the Sprite object.  /this controls the Sprite's opacity.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
 
 #####Type
 float
@@ -341,6 +341,104 @@ float
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.z = 4;
+```
+
+[Back to top](#top)
+
+---
+
+###Instance Methods
+
+####.autoDraw(...)
+This is the default method Sprites use to draw themselves onto the canvas.  This method is called automatically by the engine, unless `.draw` is overwritten.  This method should not be overwritten, and will usually not need to be called manually.
+
+#####Syntax
+```javascript
+sprite.autoDraw(context2D: layer);
+```
+
+#####Parameters
+- **layer** - *Required.* This is the context to which the Sprite should be drawn.
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.draw = hero.autoDraw; //Sets the sprite's draw function back to default
+
+```
+
+[Back to top](#top)
+
+---
+####.centerHandle()
+This method automatically sets the Sprite's handle to its center coordinates.
+
+#####Syntax
+```javascript
+sprite.centerHandle();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.centerHandle();
+```
+
+[Back to top](#top)
+
+---
+####.draw(...)
+This method is called automatically by the engine. By default, it refers to `.autoDraw`, but it can be overwritten for flexibility.
+
+#####Syntax
+```javascript
+sprite.draw(context2D: layer);
+```
+
+#####Parameters
+- **layer** - *Required.* This is the context to which the Sprite should be drawn.
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.draw = function(layer){
+    if (this.width > 0)
+    {
+	this.autoDraw(layer);
+    }
+};
+
+```
+
+[Back to top](#top)
+
+---
+
+####.drawBoundingBox(...)
+This method draws a Sprite's bounding box.  This method should be called during a call to `.draw(...)` to work properly.
+
+#####Syntax
+```javascript
+sprite.drawBoundingBox(context2D: layer, strokeStyle: strokeStyle, float: lineWidth);
+```
+
+#####Parameters
+- **layer** - *Required.* This is the context to which the Sprite should be drawn.
+- **strokeStyle** - *Required.* Describes the desired color, pattern, or gradient of the bounding box outline. Follows the same format as the `.strokeStyle` property of the 2D canvas context.
+- **lineWidth** - *Required.* The desired line width of the bounding box.  Follows the same format as the `.lineWidth` property of the 2D canvas context.
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.draw = function(layer){
+    this.autoDraw(layer);
+    this.drawBoundingBox(layer);
+};
+
 ```
 
 [Back to top](#top)
