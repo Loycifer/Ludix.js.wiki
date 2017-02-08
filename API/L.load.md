@@ -1,6 +1,7 @@
 - [L.load](#lload)
   - [.audio(...)](#audio)
   - [.base64Texture(...)](#base64texture)
+  - [.INIFile(...)](#inifile)
   - [.texture(...)](#texture)
 
 ###L.load
@@ -11,7 +12,7 @@ This namespace holds the functions used for loading image and audio resources.  
 ---
 
 ####.audio(...)
-This function loads audio files into the engines resource pool.  These files can then be used for sound effects and music.  This function only checks the specified 'resources/sounds' folder.  Currently, the engine looks for audio files of highest compatibility with the browser, choosing from *.ogg, *.m4a, and *.wav.  It is recommended that you have each audio file both in *.ogg and *.m4a format.  *.mp3 files are not supported for licensing reasons.  After loading, the texture can be accessed at L.sound['soundName'].
+This function loads audio files into the engine's resource pool.  These files can then be used for sound effects and music.  This function only checks the specified 'resources/sounds' folder.  Currently, the engine looks for audio files of highest compatibility with the browser, choosing from *.ogg, *.m4a, and *.wav.  It is recommended that you have each audio file both in *.ogg and *.m4a format.  *.mp3 files are not supported for licensing reasons.  After loading, the texture can be accessed at L.sound['soundName'].
 
 #####Syntax
 ```javascript
@@ -55,8 +56,31 @@ L.load.base64Texture('data:image/png;base64,iVBORw0...KGgoAA','spaceship');
 
 ---
 
+####.INIFilfe(...)
+This function loads .ini files into the engine's resource pool.  The contents of the .ini file are converted to a JavaScript object residing at `L.INI[nameSpace]`, where `nameSpace` is a string supplied to the function.  Supports .ini headers.  The file does not need to have the *.ini extension.
+
+#####Syntax
+```javascript
+L.load.INIFile(string: fileName[, string: nameSpace]);
+```
+
+#####Parameters
+- **fileName** - *Required.* The name of the image file to load. This can contain path information if the image is in a subfolder.
+- **nameSpace** - *Required.*  A name by which to refer to the INI object.  This name should be unique.
+
+#####Example
+
+```javascript
+L.load.INIFile('enemies.ini','enemyDatabase');
+var cyclops = L.INI['enemyDatabase']['Cyclops'];
+
+```
+
+[Back to top](#top)
+
+---
 ####.texture(...)
-This function loads image files into the engines resource pool.  This function only checks the specified 'resources/textures' folder.  The preferred image format tends to be .png, but all web-compatible image formats can be used.  After loading, the texture can be accessed at L.texture['textureName'].
+This function loads image files into the engine's resource pool.  This function only checks the specified 'resources/textures' folder.  The preferred image format tends to be .png, but all web-compatible image formats can be used.  After loading, the texture can be accessed at L.texture['textureName'].
 
 #####Syntax
 ```javascript

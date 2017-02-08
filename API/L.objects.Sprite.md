@@ -66,7 +66,7 @@ var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 
 ###.alpha
 
-Holds the alpha value of the Sprite object.  /this controls the Sprite's opacity.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
+Holds the alpha value of the Sprite object.  This controls the Sprite's opacity.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
 
 #####Type
 float
