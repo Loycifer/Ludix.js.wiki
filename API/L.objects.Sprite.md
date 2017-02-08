@@ -42,7 +42,7 @@
 ---
 
 ###L.objects.Sprite(...)
-Creates a new Sprite instance.  A Sprite is a game object that can be represented with an image, such as characters, scenery, and backgrounds.  Sprite objects are made visible and interactive by adding them to one of a Scene's Layers.
+Creates a new Sprite instance.  Sprites are game objects that can be represented with an image, such as characters, scenery, and backgrounds.  Sprite objects are made visible and interactive by adding them to one of a Scene's Layers.
 
 #####Syntax
 ```javascript
@@ -66,7 +66,7 @@ var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 
 ###.alpha
 
-Holds the alpha value of the Sprite object.  Can accept any value between '0' and '1.0'. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
+Holds the alpha value of the Sprite object.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
 
 #####Type
 float
@@ -82,7 +82,7 @@ cloud.alpha  = 0.8;
 ---
 
 ####.angle
-Hold's the Sprite's angle.  The angle value is expressed in Radians.
+Holds the Sprite's angle.  The angle value is expressed in Radians.
 
 #####Type
 float
@@ -162,7 +162,7 @@ hero.handle.y = hero.center.y; //Centers the y-coordinate of the Sprite's handle
 ---
 
 ####.height
-Holds the height in pixels of the Sprite object. The Sprite inherits its height value from the texture during construction.  If this fails, the height value remains '0' and may have to be set manually.
+Holds the height in pixels of the Sprite object. The Sprite inherits its height value from the texture during construction.  If this fails, the height value remains `0` and may have to be set manually.
 
 #####Type
 float
@@ -185,14 +185,14 @@ boolean
 
 #####Example
 ```javascript
-var unresponsiveHero = L.objects.Sprite('heroTexture');
+var unresponsiveHero = new L.objects.Sprite('heroTexture');
 unresponsiveHero.isClickable = false;
 ```
 [Back to top](#top)
 
 ---
 ####.offset.x
-Holds the x-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's x position without overwriting its x-coordinate.
+Holds the x-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's x position without overwriting its `.x` property.
 
 #####Type
 float
@@ -207,7 +207,7 @@ hero.offset.x = 100; //The hero appears 100 pixels to the right of his x positio
 
 ---
 ####.offset.y
-Holds the y-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's y position without overwriting its y-coordinate.
+Holds the y-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's y position without overwriting its `.y` property.
 
 #####Type
 float
@@ -215,7 +215,7 @@ float
 #####Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
-hero.offset.y = 100; //The hero appears 100 pixels lower than his x position
+hero.offset.y = 100; //The hero appears 100 pixels lower than his y position
 ```
 
 [Back to top](#top)
@@ -230,8 +230,8 @@ float
 
 #####Example
 ```javascript
-var hero = new L.objects.Sprite('heroTexture');
-hero.scale.x = 2; //The hero's apparent width is doubled
+var fatHero = new L.objects.Sprite('heroTexture');
+fatHero.scale.x = 2; //The hero's apparent width is doubled
 ```
 
 [Back to top](#top)
@@ -246,8 +246,8 @@ float
 
 #####Example
 ```javascript
-var hero = new L.objects.Sprite('heroTexture');
-hero.scale.y = 2; //The hero's apparent height is doubled
+var tallHero = new L.objects.Sprite('heroTexture');
+tallHero.scale.y = 2; //The hero's apparent height is doubled
 ```
 
 [Back to top](#top)
@@ -277,15 +277,15 @@ boolean
 
 #####Example
 ```javascript
-var invisibleHero = L.objects.Sprite('heroTexture');
-invisibleHere.visible = false;
+var invisibleHero = new L.objects.Sprite('heroTexture');
+invisibleHero.visible = false;
 ```
 [Back to top](#top)
 
 ---
 
 ####.width
-Holds the width in pixels of the Sprite object. The Sprite inherits its width value from the texture during construction.  If this fails, the width value remains '0' and may have to be set manually.
+Holds the width in pixels of the Sprite object. The Sprite inherits its width value from the texture during construction.  If this fails, the width value remains `0` and may have to be set manually.
 
 #####Type
 float
