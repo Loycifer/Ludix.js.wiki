@@ -51,7 +51,7 @@ new L.objects.Sprite(string: textureName, object: options);
 
 #####Parameters
 - **textureName** - *Required.* The name of the Sprite's desired texture.
-- **options** - *Experimental* This object can contain properties you wish to have applied to the Sprite during construction.
+- **options** - *Optional.* This object can contain properties you wish to have applied to the Sprite during construction.
 
 #####Example
 ```javascript
@@ -97,3 +97,62 @@ hero.angle = Math.PI / 2; //Rotates the hero by 90 degrees
 
 ---
 
+####.center.x
+*Read-only.* Returns the x coordinate of the Sprite's center.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroCenterX = hero.center.x;
+```
+
+[Back to top](#top)
+
+---
+
+####.center.y
+*Read-only.* Returns the y coordinate of the Sprite's center.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroCenterY = hero.center.y;
+```
+
+[Back to top](#top)
+
+---
+
+####.handle.x
+Holds the x-coordinate of the Sprite's handle.  This is the location by which the sprite is "held".  The default value is `0`.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.handle.x = hero.center.x; //Centers the x-coordinate of the Sprite's handle
+```
+
+[Back to top](#top)
+
+---
+
+####.handle.y
+Holds the y-coordinate of the Sprite's handle.  This is the location by which the sprite is "held".  The default value is `0`.
+
+#####Type
+float
+
+#####Example
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.handle.y = hero.center.y; //Centers the y-coordinate of the Sprite's handle
+```
