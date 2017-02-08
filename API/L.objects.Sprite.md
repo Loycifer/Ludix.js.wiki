@@ -444,3 +444,129 @@ hero.draw = function(layer){
 [Back to top](#top)
 
 ---
+####.flipHorizontal()
+This method flips the Sprite horizontally by multiplying its `.scale.x` property by `-1`.
+
+#####Syntax
+```javascript
+sprite.flipHorizontal();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.flipHorizontal();
+```
+
+[Back to top](#top)
+
+---
+####.flipVertical()
+This method flips the Sprite vertically by multiplying its `.scale.y` property by `-1`.
+
+#####Syntax
+```javascript
+sprite.flipVertical();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+hero.flipVertical();
+```
+
+[Back to top](#top)
+
+---
+####.getScreenX()
+Returns the Sprite's on-screen x-coordinate.
+
+#####Syntax
+```javascript
+sprite.getScreenX();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroX = hero.getScreenX();
+```
+
+[Back to top](#top)
+
+---
+####.getScreenY()
+Returns the Sprite's on-screen y-coordinate.
+
+#####Syntax
+```javascript
+sprite.getScreenY();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroY = hero.getScreenY();
+```
+
+[Back to top](#top)
+
+---
+####.getVertices()
+Returns a two-dimensional array containing the Sprite's vertices.
+
+#####Syntax
+```javascript
+sprite.getVertices();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroVerticesArray = hero.getVertices();
+```
+
+[Back to top](#top)
+
+---
+####.getX()
+Returns the Sprite's global x-coordinate.
+
+#####Syntax
+```javascript
+sprite.getX();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroWorldX = hero.getX();
+```
+
+[Back to top](#top)
+
+---
+####.getY()
+Returns the Sprite's global y-coordinate.
+
+#####Syntax
+```javascript
+sprite.getY();
+```
+
+#####Example
+
+```javascript
+var hero = new L.objects.Sprite('heroTexture');
+var heroWorldY = hero.getY();
+```
+
+[Back to top](#top)
+
+---
