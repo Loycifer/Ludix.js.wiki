@@ -46,15 +46,16 @@ Creates a new Sprite instance.  A Sprite is a game object that can be represente
 
 #####Syntax
 ```javascript
-new L.objects.Sprite(string: name);
+new L.objects.Sprite(string: textureName, object: options);
 ```
 
 #####Parameters
-- **name** - *Required.* The name of the Sprite object.
+- **textureName** - *Required.* The name of the Sprite's desired texture.
+- **options** - *Experimental* This object can contain properties you wish to have applied to the Sprite during construction.
 
 #####Example
 ```javascript
-var heroPlayer = new L.objects.Sprite('Hero');
+var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 ```
 
 [Back to top](#top)
@@ -72,6 +73,7 @@ float
 
 #####Example
 ```javascript
+var cloud = new L.objects.Sprite('cloudTexture');
 cloud.alpha  = 0.8;
 ```
 
@@ -87,6 +89,7 @@ float
 
 #####Example
 ```javascript
+var hero = new L.objects.Sprite('heroTexture');
 hero.angle = Math.PI / 2; //Rotates the hero by 90 degrees
 ```
 
