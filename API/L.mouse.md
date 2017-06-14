@@ -10,12 +10,12 @@
     - [.setMouseCoords(...)](#setmousecoords)
     - [.setupEventListeners()](#setupeventlisteners)
 
-###L.mouse
+### L.mouse
 This namespace holds properties and functions related to mouse and touch input.
 
-###Properties
+### Properties
 
-####.buttons
+#### .buttons
 
 An array which holds the state of the mouse buttons.  Element 0 is the left mouse button, 1 is the middle, and 2 is the right.  Each button has three properties:
 - **.name** - The name of the button
@@ -23,10 +23,10 @@ An array which holds the state of the mouse buttons.  Element 0 is the left mous
 - **.lastDown** - An object containing the screen coordinates of the last mouseDown event at .x and .y.
 Functions for querying the mouse state are a planned feature.
 
-#####Type
+##### Type
 array
 
-#####Example
+##### Example
 ```javascript
 var isLeftButtonDown = L.mouse.buttons[0].isDown;
 var xAtButtonPress = L.mouse.buttons[0].lastDown.x;
@@ -36,14 +36,14 @@ var xAtButtonPress = L.mouse.buttons[0].lastDown.x;
 
 ---
 
-####.touchEnabled
+#### .touchEnabled
 
 A boolean specifying whether touch input has been detected by the engine.  Can be overridden by the user, but may have unexpected side-effects.
 
-#####Type
+##### Type
 boolean
 
-#####Example
+##### Example
 ```javascript
 var canTouch = L.mouse.touchEnabled;
 ```
@@ -52,14 +52,14 @@ var canTouch = L.mouse.touchEnabled;
 
 ---
 
-####.x
+#### .x
 
 The last detected screen X coordinate of the mouse or touch pointer.  It is updated on every mouse or touch event, including movement.  Can be useful in configuring mouseOver effects.
 
-#####Type
+##### Type
 int
 
-#####Example
+##### Example
 ```javascript
 var currentXPosition = L.mouse.x;
 ```
@@ -68,14 +68,14 @@ var currentXPosition = L.mouse.x;
 
 ---
 
-####.y
+#### .y
 
 The last detected screen y coordinate of the mouse or touch pointer.  It is updated on every mouse or touch event, including movement.  Can be useful in configuring mouseOver effects.
 
-#####Type
+##### Type
 int
 
-#####Example
+##### Example
 ```javascript
 var currentYPosition = L.mouse.y;
 ```
@@ -84,18 +84,18 @@ var currentYPosition = L.mouse.y;
 
 ---
 
-###Functions
+### Functions
 
-####.reset()
+#### .reset()
 
 Resets the mouse state, lifting all buttons.
 
-#####Syntax
+##### Syntax
 ```javascript
 L.mouse.reset();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 window.addEventListener('blur',function(L.mouse.reset()));
@@ -105,19 +105,19 @@ window.addEventListener('blur',function(L.mouse.reset()));
 
 ---
 
-####.handleClick(...)
+#### .handleClick(...)
 This functions is called by the engine on every mouse click event.  It calculates the position relative to the canvas, updates the mouse state, and then calls the current scene's .handleClick(...) method.  You should not need to use this function unless you mean to simulate mouse events.
 
-#####Syntax
+##### Syntax
 ```javascript
 L.mouse.handleClick(event: e);
 ```
 
-#####Parameters
+##### Parameters
 - **e** - *Required.* The mouse event.
 
 
-#####Example
+##### Example
 
 ```javascript
 L.mouse.handleClick(mouseEvent);
@@ -127,19 +127,19 @@ L.mouse.handleClick(mouseEvent);
 
 ---
 
-####.setMouseCoords(...)
+#### .setMouseCoords(...)
 This functions takes an event and updates the .x and y. properties of the mouse object.  You should not need to use this function unless you mean to simulate mouse events.
 
-#####Syntax
+##### Syntax
 ```javascript
 L.mouse.setMouseCoords(event: e);
 ```
 
-#####Parameters
+##### Parameters
 - **e** - *Required.* The mouse event.
 
 
-#####Example
+##### Example
 
 ```javascript
 L.mouse.setMouseCoords(mouseEvent);
@@ -149,10 +149,10 @@ L.mouse.setMouseCoords(mouseEvent);
 
 ---
 
-####.setupEventListeners()
+#### .setupEventListeners()
 This functions sets up the event listeners for mouse and touch input.  You should not need to call this function.
 
-#####Syntax
+##### Syntax
 ```javascript
 L.mouse.setupEventListeners();
 ```
