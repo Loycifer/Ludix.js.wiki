@@ -21,18 +21,18 @@
 
 ---
 
-###L.objects.Scene(...)
+### L.objects.Scene(...)
 Creates a new Scene instance.  The Scene is the most basic building block of the engine.  Each scene can contain multiple layers, while each layer can contain multiple game objects.
 
-#####Syntax
+##### Syntax
 ```javascript
 new L.objects.Scene(string: name);
 ```
 
-#####Parameters
+##### Parameters
 - **name** - *Required.* The name of the scene object.
 
-#####Example
+##### Example
 ```javascript
 var titleScene = new L.objects.Scene('title');
 
@@ -42,16 +42,16 @@ var titleScene = new L.objects.Scene('title');
 
 ---
 
-###Instance Properties
+### Instance Properties
 
-####.bgFill
+#### .bgFill
 
 Holds the color or fill style of the scene's background.  Can accept all types of values that canvas context.fillStyle will accept.  Default value is `'blueviolet'`.
 
-#####Type
+##### Type
 string | gradient | pattern
 
-#####Example
+##### Example
 ```javascript
 scene.bgFill = "#000000";
 ```
@@ -60,13 +60,13 @@ scene.bgFill = "#000000";
 
 ---
 
-####.camera
+#### .camera
 Holds the scene's active camera object.
 
-#####Type
+##### Type
 object | L.objects.Camera
 
-#####Example
+##### Example
 ```javascript
 scene.camera.x += 10;
 ```
@@ -75,13 +75,13 @@ scene.camera.x += 10;
 
 ---
 
-####.keymap
+#### .keymap
 Holds the scene's active keymap object.  New scenes are instantiated with a new keymap attached.
 
-#####Type
+##### Type
 object | L.keyboard.Keymap
 
-#####Example
+##### Example
 ```javascript
 scene.keymap.bindKey('up', 'keydown', movePlayerUp);
 ```
@@ -90,13 +90,13 @@ scene.keymap.bindKey('up', 'keydown', movePlayerUp);
 
 ---
 
-####.layerOrder
+#### .layerOrder
 An array of strings which specifies in what order a scene's layers should be updated and rendered.  By default, layer names are appended to the end of the array when a layer is added to a scene.
 
-#####Type
+##### Type
 array\[string\]
 
-#####Example
+##### Example
 
 ```javascript
 scene.layerOrder = ['background', 'players', 'effects', 'HUD'];
@@ -106,13 +106,13 @@ scene.layerOrder = ['background', 'players', 'effects', 'HUD'];
 
 ---
 
-####.layers
+#### .layers
 An object containing a scene's layer objects.  New layers can be added with method .newLayer(...), and existing layers can be added with method .addLayerObject(...).  Layers can be accessed by using the layer's name as a key in the .layers object.
 
-#####Type
+##### Type
 object
 
-#####Example
+##### Example
 
 ```javascript
 var backgroundLayer = scene.layers.background;
@@ -124,13 +124,13 @@ var backgroundLayer = scene.layers['background'];
 
 ---
 
-####.motionBlur
+#### .motionBlur
 A number between 0 and 1 representing the opacity of each frame.  Lower numbers result in more motion blur.  Values below 0.5 may cause permanent trails and strange screen artifacts.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 
 ```javascript
 scene.motionBlur = 0.8;
@@ -140,13 +140,13 @@ scene.motionBlur = 0.8;
 
 ---
 
-####.name
+#### .name
 Holds the name of the scene instance.  This name is used to refer to the scene in the .layers and .layerOrder properties.  Changing this value after instantiation is not recommended.
 
-#####Type
+##### Type
 string
 
-#####Example
+##### Example
 
 ```javascript
 var sceneName = scene.name;
@@ -156,20 +156,20 @@ var sceneName = scene.name;
 
 ---
 
-###Instance Methods
+### Instance Methods
 
-####.addLayerObject(...)
+#### .addLayerObject(...)
 Adds an existing layer object to a scene.  This is useful if you have layers such as HUDS which should appear in multiple scenes.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.addLayerObject(object: layer);
 ```
 
-#####Parameters
+##### Parameters
 - **layer** - *Required.* The layer object you wish to add to the scene.
 
-#####Example
+##### Example
 
 ```javascript
 var HUDLayer = new L.objects.Layer('HUDLayer');
@@ -181,19 +181,19 @@ scene.addLayerObject(HUDLayer);
 
 ---
 
-####.addObjectToLayer(...)
+#### .addObjectToLayer(...)
 Add a game object to one of the Scene's layers.  Behaviour is identical to the Layer object's .addObject method.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.addObjectToLayer(object: gameOject, string: layerName);
 ```
 
-#####Parameters
+##### Parameters
 - **gameObject** - *Required.* The object you wish to add to the layer.
 - **layerName** - *Required.* The name of the layer you wish to add to.
 
-#####Example
+##### Example
 
 ```javascript
 scene.addObjectToLayer(someObject, 'background');
@@ -204,15 +204,15 @@ scene.addObjectToLayer(someObject, 'background');
 
 ---
 
-####.autoDraw(...)
+#### .autoDraw(...)
 This method is called by the engine when no .draw(...) method has been specified.  Overwriting this method is not recommended.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.autoDraw();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 scene.autoDraw(L.system.bufferContext[0]);
@@ -223,18 +223,18 @@ scene.autoDraw(L.system.bufferContext[0]);
 
 ---
 
-####.autoUpdate(...)
+#### .autoUpdate(...)
 This method is called by the engine when no .update(...) method has been specified.  Overwriting this method is not recommended.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.autoUpdate(float: dt);
 ```
 
-#####Parameters
+##### Parameters
 - **dt** - *Required.* This argument holds the current frame's delta time value.
 
-#####Example
+##### Example
 
 ```javascript
 scene.autoUpdate(L.system.dt);
@@ -245,15 +245,15 @@ scene.autoUpdate(L.system.dt);
 
 ---
 
-####.draw()
+#### .draw()
 This method is called by the engine.  By default, the .draw() method points to the autoDraw(...) method.  Overwriting this method should not be necessary.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.draw();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 scene.draw = function() {
@@ -267,21 +267,21 @@ scene.draw = function() {
 ---
 
 
-####.handleClick(...)
+#### .handleClick(...)
 This method is called by the engine when a mouse or touch event fires.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.handleClick(float: mouseX, float: mouseY, event: e);
 ```
 
-#####Parameters
+##### Parameters
 - **mouseX** - *Required.* The screen X position of the mouse event.
 - **mouseY** - *Required.* The screen Y position of the mouse event.
 - **e** - *Required.* The mouse event.
 
 
-#####Example
+##### Example
 
 ```javascript
 scene.handleClick(100,50,e);
@@ -291,19 +291,19 @@ scene.handleClick(100,50,e);
 
 ---
 
-####.newLayer(...)
+#### .newLayer(...)
 Creates a new layer and adds it to the scene.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.newLayer(string: name);
 ```
 
-#####Parameters
+##### Parameters
 - **name** - *Required.* The name of the layer.
 
 
-#####Example
+##### Example
 
 ```javascript
 var skyLayer = scene.newLayer('sky');
@@ -313,15 +313,15 @@ var skyLayer = scene.newLayer('sky');
 
 ---
 
-####.setScene()
+#### .setScene()
 Instructs the engine to switch to this scene before the next frame.  This is the most visually stable way of switching scenes.  Use this instead of setting L.system.currentScene directly.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.setScene();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 if (condition === met)
@@ -334,18 +334,18 @@ if (condition === met)
 
 ---
 
-####.update(...)
+#### .update(...)
 This method is called by the engine.  By default, this method points to the .autoUpdate(...) method.
 
-#####Syntax
+##### Syntax
 ```javascript
 scene.update(float: dt);
 ```
 
-#####Parameters
+##### Parameters
 - **dt** - *Required.* This argument holds the current frame's delta time value.
 
-#####Example
+##### Example
 
 ```javascript
 scene.update = function(dt)
