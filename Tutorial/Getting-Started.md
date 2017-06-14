@@ -3,7 +3,7 @@
 - [Review](#review)
 
 
-###Preparing Your Game Folder
+### Preparing Your Game Folder
 
 
 If you haven't already, clone or [download](https://github.com/Loycifer/Ludix.js/archive/master.zip) the Ludix.js repository.  In the repository, you'll find a folder called 'build'.  This is the folder you'll want to use to build your game or application.  You can work directly in this folder, move it, copy it, and/or rename it.  You probably should rename it.  Unless your game is called 'build'.
@@ -28,7 +28,7 @@ The 'resources' folder is where you'll want to place your game assets; images in
 
 To make sure that you've done everything correctly, try running the 'index.html' file.  You should see the Ludix loadscreen play; if you see nothing, you may have misconfigured your .html file.
 
-###Understanding the Game Template
+### Understanding the Game Template
 
 Now let's take alook at your main JavaScript file, the one previosuly named 'YOURGAME.js'.  You'll see that this file contains three functions: `L.game.settings`, `L.game.resources`, and `L.game.main`.
 
@@ -41,7 +41,7 @@ Now let's take alook at your main JavaScript file, the one previosuly named 'YOU
 If all of this made sense to you, then you're ready to move on to the next tutorial: [Creating a Sprite](Creating a Sprite).
 
 
-###Review
+### Review
 
 - Download the Ludix.js repository.
 - Everything you need is in the `build` folder, feel free to rename it
