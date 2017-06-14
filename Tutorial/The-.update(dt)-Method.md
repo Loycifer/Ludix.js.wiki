@@ -4,7 +4,7 @@
 - [We All Float Down Here](#we-all-float-down-here)
 - [Review](#review)
 
-###Is Delta-Time Like Hammer-Time?
+### Is Delta-Time Like Hammer-Time?
 
 No, why would you think that?  In mathematics, Delta represents change, so Delta-Time means "change in time".  In the context of a game loop, Delta-Time or `dt` is the amount of time that has passed between the current frame and the previous frame.  This number is useful in systems like JavaScript, where the frame rate is variable instead of fixed.
 
@@ -12,7 +12,7 @@ In Ludix.js, `dt` is given in number of seconds.  Hence, if you want a Sprite to
 
 
 
-###Walk This Way
+### Walk This Way
 
 We'll be using the code generated in the previous tutorial.  Start by restoring the ghost's angle, scale, and alpha properties, and setting its .x property to `100`.  You should wind up with a `main` function like this:
 
@@ -93,7 +93,7 @@ L.game.main = function() {
 };
 ```
 
-###Don't Let Him Escape
+### Don't Let Him Escape
 
 Let's tell the ghost to turn around when he hits the edge of the screen.  To do this, we need to add an `if` statement to the ghost's update function.  First, we'll want to check if the ghost's `.x` coordinate is greater than the width of the screen, and if the ghost's speed is a positive value. If both of these condition are true, we tell the ghost to multiple his speed by `-1` in order to reverse it.  Add the following line to the ghost's update function:
 
@@ -168,7 +168,7 @@ L.game.main = function() {
 };
 ```
 
-###We All Float Down Here
+### We All Float Down Here
 
 Walking left and right is pretty fancy, but not exactly what one would call scary.  What our ghost really needs is a sine wave to follow.  To use a sine wave, we'll need to keep track of time passed, so let's give the ghost a new property and set to 0:
 
@@ -225,7 +225,7 @@ L.game.main = function() {
 
 Play around with the numbers if you want, and when you're ready, continue on to MOUSE INPUT (coming soon).
 
-###Review
+### Review
 
 - Delta-Time (`dt`) gives the number of seconds since the previous frame
 - An object's `.update` method runs once per frame
@@ -237,4 +237,4 @@ Play around with the numbers if you want, and when you're ready, continue on to 
 
 Previous | Next
 ---|---:
-[Creating a Sprite](Creating a Sprite)|Mouse Input
+[Creating a Sprite](Creating-a-Sprite)|Mouse Input
