@@ -41,19 +41,19 @@
 
 ---
 
-###L.objects.Sprite(...)
+### L.objects.Sprite(...)
 Creates a new Sprite instance.  Sprites are game objects that can be represented with an image, such as characters, scenery, and backgrounds.  Sprite objects are made visible and interactive by adding them to one of a Scene's Layers.
 
-#####Syntax
+##### Syntax
 ```javascript
 new L.objects.Sprite(string: textureName, object: options);
 ```
 
-#####Parameters
+##### Parameters
 - **textureName** - *Required.* The name of the Sprite's desired texture.
 - **options** - *Optional.* This object can contain properties you wish to have applied to the Sprite during construction.
 
-#####Example
+##### Example
 ```javascript
 var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 ```
@@ -62,16 +62,16 @@ var heroPlayer = new L.objects.Sprite('heroTexture',{x:100;y:200});
 
 ---
 
-###Instance Properties
+### Instance Properties
 
-###.alpha
+### .alpha
 
 Holds the alpha value of the Sprite object.  This controls the Sprite's opacity.  Can accept any value between `0` and `1.0`. The default value of `1.0` makes the Sprite fully opaque, while an alpha value of `0` renders the Sprite fully transparent.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var cloud = new L.objects.Sprite('cloudTexture');
 cloud.alpha  = 0.8;
@@ -81,13 +81,13 @@ cloud.alpha  = 0.8;
 
 ---
 
-####.angle
+#### .angle
 Holds the Sprite's angle.  The angle value is expressed in Radians.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.angle = Math.PI / 2; //Rotates the hero by 90 degrees
@@ -97,13 +97,13 @@ hero.angle = Math.PI / 2; //Rotates the hero by 90 degrees
 
 ---
 
-####.center.x
+#### .center.x
 *Read-only.* Returns the x coordinate of the Sprite's center.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 var heroCenterX = hero.center.x;
@@ -113,13 +113,13 @@ var heroCenterX = hero.center.x;
 
 ---
 
-####.center.y
+#### .center.y
 *Read-only.* Returns the y coordinate of the Sprite's center.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 var heroCenterY = hero.center.y;
@@ -129,13 +129,13 @@ var heroCenterY = hero.center.y;
 
 ---
 
-####.handle.x
+#### handle.x
 Holds the x-coordinate of the Sprite's handle.  This is the location by which the sprite is "held".  The default value is `0`.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.handle.x = hero.center.x; //Centers the x-coordinate of the Sprite's handle
@@ -145,13 +145,13 @@ hero.handle.x = hero.center.x; //Centers the x-coordinate of the Sprite's handle
 
 ---
 
-####.handle.y
+#### .handle.y
 Holds the y-coordinate of the Sprite's handle.  This is the location by which the sprite is "held".  The default value is `0`.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.handle.y = hero.center.y; //Centers the y-coordinate of the Sprite's handle
@@ -161,13 +161,13 @@ hero.handle.y = hero.center.y; //Centers the y-coordinate of the Sprite's handle
 
 ---
 
-####.height
+#### .height
 Holds the height in pixels of the Sprite object. The Sprite inherits its height value from the texture during construction.  If this fails, the height value remains `0` and may have to be set manually.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 var heroHeight = hero.height;
@@ -177,13 +177,13 @@ var heroHeight = hero.height;
 
 ---
 
-####.isClickable
+#### .isClickable
 Determines whether the Sprite should respond to mouse clicks.  Default value is `true`.
 
-#####Type
+##### Type
 boolean
 
-#####Example
+##### Example
 ```javascript
 var unresponsiveHero = new L.objects.Sprite('heroTexture');
 unresponsiveHero.isClickable = false;
@@ -191,13 +191,13 @@ unresponsiveHero.isClickable = false;
 [Back to top](#top)
 
 ---
-####.offset.x
+#### .offset.x
 Holds the x-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's x position without overwriting its `.x` property.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.offset.x = 100; //The hero appears 100 pixels to the right of his x position
@@ -206,13 +206,13 @@ hero.offset.x = 100; //The hero appears 100 pixels to the right of his x positio
 [Back to top](#top)
 
 ---
-####.offset.y
+#### .offset.y
 Holds the y-coordinate of the Sprite's offset.  This can be used to adjust the Sprite's y position without overwriting its `.y` property.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.offset.y = 100; //The hero appears 100 pixels lower than his y position
@@ -222,13 +222,13 @@ hero.offset.y = 100; //The hero appears 100 pixels lower than his y position
 
 ---
 
-####.scale.x
+#### .scale.x
 Holds the factor of the Sprite's width.  The default value of `1` keeps the Sprite at its original width.  Lower values compress the Sprite horizontally, while higher values stretch the Sprite horizontally.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var fatHero = new L.objects.Sprite('heroTexture');
 fatHero.scale.x = 2; //The hero's apparent width is doubled
@@ -238,13 +238,13 @@ fatHero.scale.x = 2; //The hero's apparent width is doubled
 
 ---
 
-####.scale.y
+#### .scale.y
 Holds the factor of the Sprite's height.  The default value of `1` keeps the Sprite at its original height.  Lower values compress the Sprite vertically, while higher values stretch the Sprite vertically.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var tallHero = new L.objects.Sprite('heroTexture');
 tallHero.scale.y = 2; //The hero's apparent height is doubled
@@ -254,13 +254,13 @@ tallHero.scale.y = 2; //The hero's apparent height is doubled
 
 ---
 
-####.texture
+#### .texture
 Holds a reference to the Sprite's texture. Can be changed manually.  When manually changing a texture, the Sprite's dimensions may have to be manually updated as well.
 
-#####Type
+##### Type
 object | image
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.texture = L.textures['poisonedHeroTexture'];
@@ -269,13 +269,13 @@ hero.texture = L.textures['poisonedHeroTexture'];
 [Back to top](#top)
 
 ---
-####.visible
+#### .visible
 Determines whether the Sprite should be visible or invisible.  The default value is `true`.
 
-#####Type
+##### Type
 boolean
 
-#####Example
+##### Example
 ```javascript
 var invisibleHero = new L.objects.Sprite('heroTexture');
 invisibleHero.visible = false;
@@ -284,13 +284,13 @@ invisibleHero.visible = false;
 
 ---
 
-####.width
+#### .width
 Holds the width in pixels of the Sprite object. The Sprite inherits its width value from the texture during construction.  If this fails, the width value remains `0` and may have to be set manually.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 var heroWidth = hero.width;
@@ -300,13 +300,13 @@ var heroWidth = hero.width;
 
 ---
 
-####.x
+#### .x
 Holds the value of the Sprite's global x coordinate.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.x = 500;
@@ -315,13 +315,13 @@ hero.x = 500;
 [Back to top](#top)
 
 ---
-####.y
+#### .y
 Holds the value of the Sprite's global y coordinate.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.y = 300;
@@ -331,13 +331,13 @@ hero.y = 300;
 
 ---
 
-####.z
+#### .z
 Holds the value of the Sprite's z coordinate.  This can be used for sorting the order of Sprites.
 
-#####Type
+##### Type
 float
 
-#####Example
+##### Example
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
 hero.z = 4;
@@ -347,20 +347,20 @@ hero.z = 4;
 
 ---
 
-###Instance Methods
+### Instance Methods
 
-####.autoDraw(...)
+#### .autoDraw(...)
 This is the default method Sprites use to draw themselves onto the canvas.  This method is called automatically by the engine, unless `.draw` is overwritten.  This method should not be overwritten, and will usually not need to be called manually.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.autoDraw(context2D: layer);
 ```
 
-#####Parameters
+##### Parameters
 - **layer** - *Required.* This is the context to which the Sprite should be drawn.
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -371,15 +371,15 @@ hero.draw = hero.autoDraw; //Sets the sprite's draw function back to default
 [Back to top](#top)
 
 ---
-####.centerHandle()
+#### .centerHandle()
 This method automatically sets the Sprite's handle to its center coordinates.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.centerHandle();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -389,18 +389,18 @@ hero.centerHandle();
 [Back to top](#top)
 
 ---
-####.draw(...)
+#### .draw(...)
 This method is called automatically by the engine. By default, it refers to `.autoDraw`, but it can be overwritten for flexibility.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.draw(context2D: layer);
 ```
 
-#####Parameters
+##### Parameters
 - **layer** - *Required.* This is the context to which the Sprite should be drawn.
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -417,20 +417,20 @@ hero.draw = function(layer){
 
 ---
 
-####.drawBoundingBox(...)
+#### .drawBoundingBox(...)
 This method draws a Sprite's bounding box.  This method should be called during a call to `.draw(...)` to work properly.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.drawBoundingBox(context2D: layer, strokeStyle: strokeStyle, float: lineWidth);
 ```
 
-#####Parameters
+##### Parameters
 - **layer** - *Required.* This is the context to which the Sprite should be drawn.
 - **strokeStyle** - *Required.* Describes the desired color, pattern, or gradient of the bounding box outline. Follows the same format as the `.strokeStyle` property of the 2D canvas context.
 - **lineWidth** - *Required.* The desired line width of the bounding box.  Follows the same format as the `.lineWidth` property of the 2D canvas context.
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -444,15 +444,15 @@ hero.draw = function(layer){
 [Back to top](#top)
 
 ---
-####.flipHorizontal()
+#### .flipHorizontal()
 This method flips the Sprite horizontally by multiplying its `.scale.x` property by `-1`.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.flipHorizontal();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -462,15 +462,15 @@ hero.flipHorizontal();
 [Back to top](#top)
 
 ---
-####.flipVertical()
+#### .flipVertical()
 This method flips the Sprite vertically by multiplying its `.scale.y` property by `-1`.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.flipVertical();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -480,15 +480,15 @@ hero.flipVertical();
 [Back to top](#top)
 
 ---
-####.getScreenX()
+#### .getScreenX()
 Returns the Sprite's on-screen x-coordinate.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.getScreenX();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -498,15 +498,15 @@ var heroX = hero.getScreenX();
 [Back to top](#top)
 
 ---
-####.getScreenY()
+#### .getScreenY()
 Returns the Sprite's on-screen y-coordinate.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.getScreenY();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -516,15 +516,15 @@ var heroY = hero.getScreenY();
 [Back to top](#top)
 
 ---
-####.getVertices()
+#### .getVertices()
 Returns a two-dimensional array containing the Sprite's vertices.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.getVertices();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -537,15 +537,15 @@ var heroX2 = heroVerts[2][0];
 [Back to top](#top)
 
 ---
-####.getX()
+#### .getX()
 Returns the Sprite's global x-coordinate.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.getX();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -555,15 +555,15 @@ var heroWorldX = hero.getX();
 [Back to top](#top)
 
 ---
-####.getY()
+#### .getY()
 Returns the Sprite's global y-coordinate.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.getY();
 ```
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -573,19 +573,19 @@ var heroWorldY = hero.getY();
 [Back to top](#top)
 
 ---
-####.handleClick(...)
+#### .handleClick(...)
 This method tests whether a mouse click has landed on a non-transparent pixel of the Sprite.  If the method determines that the Sprite has been clicked, it calls the Sprite's `.onClick(...)` method.  The method will not do anything if the Sprite's `.isClickable` property has been set to `false`.  This method should not be called manually.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.handleClick(float: mouseX, float: mouseY, event: e);
 ```
-#####Parameters
+##### Parameters
 - **mouseX** - *Required.* The x-coordinate of the mouse click.
 - **mouseY** - *Required.* The y-coordinate of the mouse click.
 - **e** - *Required.* The mouse event associated with the mouse click.
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -595,19 +595,19 @@ hero.handleClick(20,30,e);
 [Back to top](#top)
 
 ---
-####.isClickedPrecise(...)
+#### .isClickedPrecise(...)
 This method returns `true` if the supplied coordinates land on a non-transparent pixel within the Sprite.  Can be called manually to test if any part of the Sprite is occupying a specific screen coordinate.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.isClickedPrecise(float: mouseX, float: mouseY);
 ```
-#####Parameters
+##### Parameters
 - **mouseX** - *Required.* The x-coordinate to test.
 - **mouseY** - *Required.* The y-coordinate to test.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -617,18 +617,18 @@ var isHeroTouchingOrigin = hero.isClickedPrecise(0,0);
 [Back to top](#top)
 
 ---
-####.multiplyScale(...)
+#### .multiplyScale(...)
 This method multiplies the Sprite's `.scale.x` and `.scale.y` by the supplied factor.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.multiplyScale(float: scalar);
 ```
-#####Parameters
+##### Parameters
 - **mouseX** - *Required.* The number by which to multiply the Sprite's scale.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -638,19 +638,19 @@ hero.multiplyScale(0.3);
 [Back to top](#top)
 
 ---
-####.onClick(...)
+#### .onClick(...)
 This method is called if the Sprite determines it has been clicked on.  This method must be overwritten with the appropriate function.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.onClick(float: mouseX, float: mouseY, event: e);
 ```
-#####Parameters
+##### Parameters
 - **mouseX** - *Optional.* The x-coordinate of the mouse click.
 - **mouseY** - *Optional.* The y-coordinate of the mouse click.
 - **e** - *Optional.* The associated mouse event.
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -668,19 +668,19 @@ hero.onClick = function(mouseX, mouseY, e){
 [Back to top](#top)
 
 ---
-####.pushPosition(...)
+#### .pushPosition(...)
 This method overwrites the supplied object's position with the Sprite's position.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.pushPosition(object: obj, bool: pushOffset);
 ```
-#####Parameters
+##### Parameters
 - **obj** - *Required.* The object to which the Sprite's position should be pushed.
 - **pushOffset** - *Optional.* Controls whether the supplied object should also inherit the Sprite's offset values.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -691,19 +691,19 @@ hero.pushPosition(hat, false);
 [Back to top](#top)
 
 ---
-####.setHandle(...)
+#### .setHandle(...)
 This method sets the Sprite's handle to the supplied coordinates.  Setting `x` and `y` to `0` sets the handle at the top-left corner of the Sprite.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.setHandle(float: x, float: y);
 ```
-#####Parameters
+##### Parameters
 - **x** - *Required.* The desired x-coordinate of the handle.
 - **y** - *Required.* The desired y-coordinate of the handle.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -713,18 +713,18 @@ hero.setHandle(0, 30);
 [Back to top](#top)
 
 ---
-####.setScale(...)
+#### .setScale(...)
 This method sets the Sprite's `scale.x` and `scale.y` properties to the supplied number.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.setScale(float: scale);
 ```
-#####Parameters
+##### Parameters
 - **scale** - *Required.* The desired scale of the Sprite.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
@@ -734,18 +734,18 @@ hero.setScale(1.5);
 [Back to top](#top)
 
 ---
-####.update(...)
+#### .update(...)
 This method is called once per frame.  It must be overwritten with an appropriate function.
 
-#####Syntax
+##### Syntax
 ```javascript
 sprite.update(float: dt);
 ```
-#####Parameters
+##### Parameters
 - **dt** - *Required.* The number of seconds that have passed since the last frame.
 
 
-#####Example
+##### Example
 
 ```javascript
 var hero = new L.objects.Sprite('heroTexture');
