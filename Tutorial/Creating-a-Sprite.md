@@ -236,4 +236,4 @@ Play around with the ghost's properties, or if you're feeling particularly dange
 
 Previous | Next
 ---|---:
-[Getting Started](Getting Started)|[The .update(dt) Method](The-.update(dt)-Method)
+[Getting Started](Getting-Started)|[The .update(dt) Method](The-.update(dt)-Method)
