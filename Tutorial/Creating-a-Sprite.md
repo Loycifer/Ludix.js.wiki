@@ -1,14 +1,14 @@
-- [The Structure of a Ludix Game] (#the-structure-of-a-ludix-game)
-- [Loading Your Image] (#loading-your-image)
-- [Sir, You're Making a Scene] (#sir-youre-making-a-scene)
-- [Upside down. Boy, you turn me.] (#upside-down-boy-you-turn-me)
-- [Review] (#review)
+- [The Structure of a Ludix Game](#the-structure-of-a-ludix-game)
+- [Loading Your Image](#loading-your-image)
+- [Sir, You're Making a Scene](#sir-youre-making-a-scene)
+- [Upside down. Boy, you turn me.](#upside-down-boy-you-turn-me)
+- [Review](#review)
 
 ###  The Structure of a Ludix Game
 
 Before we create a Sprite (`L.objects.Sprite`), we need to take a look at two other objects imperative to the workings of Ludix.js: Scenes (`L.objects.Scene`) and Layers (`L.objects.Layer`).
 
-![The makeup of a Scene] (https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/tutorial-scene.png)
+![The makeup of a Scene](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/tutorial-scene.png)
 
 Scenes are the most basic building block in Ludix. If you want anything to appear in your game, it needs to be on a Layer in a Scene. Scenes can be anything: a single picture, a title menu, a single level, a parser for all levels, etc. The Ludix load screen is also a Scene. Your game can have an unlimited number of Scenes, and only one Scene will be active at any given moment.
 
@@ -20,7 +20,7 @@ Enough reading. Let's go make.
 
 To Create a Sprite (`L.objects.Sprite`), we'll need to load an image into the game. You can use any image you want, but I think it would be super cute if you used this ghost.
 
-![The Ghost from Project Troubadour] (https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/ghost.png)
+![The Ghost from Project Troubadour](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/ghost.png)
 
 Place the image in the 'resources/textures' path of your game folder. All the images you intend to use in your game should be either in this folder, or in a subfolder of this folder.
 
@@ -133,7 +133,7 @@ L.game.main = function() {
 
 With your scene built and set, save your changes and try running the 'index.html' file. (The load screen can be skipped by pressing 'esc' at any time after the resources have loaded.) If all went well, you should see the little ghost sitting at the top left of your screen, silently judging you.
 
-![Succesful Sprite Screenshot] (https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite.png)
+![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite.png)
 
 ###  Upside down. Boy, you turn me.
 
@@ -191,7 +191,7 @@ tomTheGhost.alpha = 0.5;
 
 Run 'index.html', and your ghost should be fading into the purple. You should end up with something looking like this:
 
-![Succesful Sprite Screenshot] (https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite-1.png)
+![Succesful Sprite Screenshot](https://raw.githubusercontent.com/wiki/Loycifer/Ludix.js/images/creating-a-sprite-1.png)
 
 If your ghost isn't upside down, transparent, large, and in charge, check to see if your `main` function looks similar to this:
 
@@ -218,7 +218,7 @@ L.game.main = function() {
 };
 ```
 
-Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company. When you're ready to put a little life in our dead friend, continue on to the next tutorial: [The .update(dt) Method] (The-.update(dt)-Method).
+Play around with the ghost's properties, or if you're feeling particularly dangerous, try to create another Sprite to keep this ghost company. When you're ready to put a little life in our dead friend, continue on to the next tutorial: [The .update(dt) Method](The-.update(dt)-Method).
 
 ###  Review
 
@@ -236,4 +236,4 @@ Play around with the ghost's properties, or if you're feeling particularly dange
 
 Previous | Next
 ---|---:
-[Getting Started] (Getting Started)|[The .update(dt) Method] (The-.update(dt)-Method)
+[Getting Started](Getting Started)|[The .update(dt) Method](The-.update(dt)-Method)
